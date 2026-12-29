@@ -1,22 +1,21 @@
 @keyframes soft-enter {
-  from { opacity: 0; transform: translateY(5px); }
+  from { opacity: 0; transform: translateY(7px); }
   to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes card-enter {
+  from { opacity: 0; transform: translateY(4px) scale(.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes dropdown-enter {
+  from { opacity: 0; transform: translateY(-4px) scale(.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
 
-.app-page {
-  min-height: 100vh;
-  animation: soft-enter 220ms ease-out both;
-}
-
-.loading-spinner {
-  width: 24px;
-  height: 24px;
-  border: 2px solid #dce5ef;
-  border-top-color: #247a78;
-  border-radius: 50%;
-  animation: spin 700ms linear infinite;
-}
+.app-page { min-height: 100vh; animation: soft-enter 260ms ease-out both; }
+.loading-spinner { width: 25px; height: 25px; border: 2px solid #e4ddd3; border-top-color: #e87961; border-radius: 50%; animation: spin 700ms linear infinite; }

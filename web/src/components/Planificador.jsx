@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import useRamos from "../hooks/useRamos";
@@ -6,12 +6,7 @@ import detectarTopes from "../utils/detectarTopes";
 import { detectarTopesEntre } from "../utils/detectarTopes";
 import CalendarioSemanal from "./CalendarioSemanal";
 import Icon from "./Icon";
-
-const limpiarTexto = (valor) =>
-  valor
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLocaleLowerCase("es");
+import SelectorRamo from "./SelectorRamo";
 
 const obtenerTipoActividad = (descripcion) => {
   if (/cátedra/i.test(descripcion)) return "Cátedra";
@@ -72,11 +67,12 @@ const Planificador = ({ modo = "planificador" }) => {
   const router = useRouter();
   const carrera =
     typeof router.query.carrera === "string" ? router.query.carrera : "informatica";
-  const [ramos, , ramosTotales] = useRamos(carrera);
-  const [busqueda, setBusqueda] = useState("");
+  const [, , ramosTotales] = useRamos(carrera);
   const [seleccion, setSeleccion] = useState([]);
+  const [filasVacias, setFilasVacias] = useState([]);
   const [carreraCargada, setCarreraCargada] = useState(null);
   const [mostrarConfirmacionLimpieza, setMostrarConfirmacionLimpieza] = useState(false);
+  const siguienteFilaVacia = useRef(1);
   const cursos = useMemo(
     () => Object.keys(ramosTotales).map((codigo) => ({
       codigo,
@@ -100,6 +96,8 @@ const Planificador = ({ modo = "planificador" }) => {
         )
       : [];
     setSeleccion(validos);
+    setFilasVacias(validos.length ? [] : [{ id: "fila-vacia-0" }]);
+    siguienteFilaVacia.current = 1;
     setCarreraCargada(carrera);
   }, [carrera]);
 
@@ -118,28 +116,50 @@ const Planificador = ({ modo = "planificador" }) => {
   const secciones = cursosSeleccionados.map((item) => item.seccion);
   const topes = detectarTopes(secciones);
   const resumenTopes = agruparTopes(topes);
-  const codigosSeleccionados = new Set(seleccion.map((item) => item.codigo));
-  const cursosFiltrados = busqueda.trim()
-    ? cursos
-        .filter((curso) => {
-          const criterio = limpiarTexto(busqueda.trim());
-          return limpiarTexto(curso.codigo).includes(criterio) ||
-            limpiarTexto(curso.nombre).includes(criterio);
-        })
-        .slice(0, 8)
-    : [];
+  const filasPlanificador = [
+    ...cursosSeleccionados.map((item) => ({ id: `ramo-${item.codigo}`, ...item, idFilaVacia: null })),
+    ...filasVacias.map((fila) => ({ id: fila.id, codigo: null, seccion: null, idFilaVacia: fila.id })),
+  ];
+  const obtenerDisponibilidad = (curso, codigoExcluir) => {
+    const otrasSecciones = cursosSeleccionados
+      .filter((item) => item.codigo !== codigoExcluir)
+      .map((item) => item.seccion);
+    return {
+      duplicado: seleccion.some((item) => item.codigo === curso.codigo && item.codigo !== codigoExcluir),
+      cantidad: curso.secciones.filter((opcion) => detectarTopesEntre(opcion, otrasSecciones).length === 0).length,
+    };
+  };
 
-  const agregarRamo = (curso) => {
-    if (codigosSeleccionados.has(curso.codigo)) return;
+  const crearFilaVacia = () => ({ id: `fila-vacia-${siguienteFilaVacia.current++}` });
+
+  const agregarFilaVacia = () => {
+    const fila = crearFilaVacia();
+    setFilasVacias((actual) => [...actual, fila]);
+  };
+
+  const seleccionarRamo = (codigoActual, codigoNuevo, idFilaVacia) => {
+    const curso = cursos.find((item) => item.codigo === codigoNuevo);
+    if (!curso) return;
+    const otrasSecciones = cursosSeleccionados
+      .filter((item) => item.codigo !== codigoActual)
+      .map((item) => item.seccion);
     const seccionCompatible = curso.secciones.find(
-      (seccion) => detectarTopesEntre(seccion, secciones).length === 0
+      (seccion) => detectarTopesEntre(seccion, otrasSecciones).length === 0
     );
     if (!seccionCompatible) return;
-    setSeleccion((actual) => [
-      ...actual,
-      { codigo: curso.codigo, paquete: seccionCompatible.paquete },
-    ]);
-    setBusqueda("");
+
+    setSeleccion((actual) => {
+      if (codigoActual) {
+        return actual.map((item) => item.codigo === codigoActual
+          ? { codigo: codigoNuevo, paquete: seccionCompatible.paquete }
+          : item);
+      }
+      if (actual.some((item) => item.codigo === codigoNuevo)) return actual;
+      return [...actual, { codigo: codigoNuevo, paquete: seccionCompatible.paquete }];
+    });
+    if (idFilaVacia) {
+      setFilasVacias((actual) => actual.filter((fila) => fila.id !== idFilaVacia));
+    }
   };
 
   const cambiarSeccion = (codigo, paquete) => {
@@ -154,8 +174,12 @@ const Planificador = ({ modo = "planificador" }) => {
     });
   };
 
-  const quitarRamo = (codigo) =>
+  const quitarRamo = (codigo) => {
     setSeleccion((actual) => actual.filter((item) => item.codigo !== codigo));
+    if (seleccion.length === 1 && filasVacias.length === 0) {
+      setFilasVacias([crearFilaVacia()]);
+    }
+  };
 
   const limpiarHorario = () => {
     if (seleccion.length) setMostrarConfirmacionLimpieza(true);
@@ -163,6 +187,7 @@ const Planificador = ({ modo = "planificador" }) => {
 
   const confirmarLimpieza = () => {
     setSeleccion([]);
+    setFilasVacias([crearFilaVacia()]);
     setMostrarConfirmacionLimpieza(false);
   };
 
@@ -190,7 +215,7 @@ const Planificador = ({ modo = "planificador" }) => {
         <div className="topbar-actions">
           <span className="save-indicator"><span className="save-dot" /> Guardado en este navegador</span>
           <button className="button button-subtle" type="button" onClick={() => window.print()}>
-            <Icon name="printer" /> <span>Imprimir</span>
+            <Icon name="download" /> <span>Guardar PDF</span>
           </button>
         </div>
       </header>
@@ -214,7 +239,7 @@ const Planificador = ({ modo = "planificador" }) => {
           <div className="panel-heading calendar-panel-heading">
             <div>
               <h2><Icon name="calendar" size={19} /> Semana</h2>
-              <p>Lunes a sábado · 08:30 a 21:35</p>
+              <p>Lunes a viernes · Bloques A–G · 08:30 a 18:50</p>
             </div>
             <span className={`schedule-status${topes.length ? " status-conflict" : ""}`}>
               <Icon name={topes.length ? "alert" : "check"} size={15} />
@@ -248,110 +273,88 @@ const Planificador = ({ modo = "planificador" }) => {
         </section>
 
         <aside className="planner-sidebar">
-          <section className="panel-card search-panel">
-            <div className="panel-heading">
-              <div><h2><Icon name="search" size={18} /> Buscar ramo</h2><p>Por nombre o código</p></div>
-            </div>
-            <label className="search-input-wrap">
-              <Icon name="search" size={18} />
-              <input
-                value={busqueda}
-                onChange={(event) => setBusqueda(event.target.value)}
-                placeholder="Ej. CBF1002 o Mecánica"
-                aria-label="Buscar asignatura por nombre o código"
-              />
-              {busqueda && <button type="button" aria-label="Limpiar búsqueda" onClick={() => setBusqueda("")}><Icon name="close" size={16} /></button>}
-            </label>
-            {busqueda.trim() && (
-              <div className="search-results">
-                {cursosFiltrados.length ? cursosFiltrados.map((curso) => {
-                  const agregado = codigosSeleccionados.has(curso.codigo);
-                  const disponibles = curso.secciones.filter((opcion) =>
-                    detectarTopesEntre(opcion, secciones).length === 0
-                  ).length;
-                  return (
-                    <div className="search-result" key={curso.codigo}>
-                      <span className="search-result-copy"><strong>{curso.nombre}</strong><small>{curso.codigo} · {disponibles} de {curso.secciones.length} disponibles</small></span>
-                      <button
-                        className={`icon-button${agregado ? " is-added" : ""}`}
-                        type="button"
-                        aria-label={agregado ? `${curso.codigo} ya está agregado` : `Agregar ${curso.nombre}`}
-                        disabled={agregado || disponibles === 0}
-                        onClick={() => agregarRamo(curso)}
-                      >
-                        <Icon name={agregado ? "check" : "plus"} size={17} />
-                      </button>
-                    </div>
-                  );
-                }) : <p className="search-empty">No encontramos asignaturas con ese nombre o código.</p>}
-                {cursosFiltrados.length === 8 && <p className="search-more">Escribe más para acotar la búsqueda.</p>}
-              </div>
-            )}
-          </section>
-
           <section className="panel-card selected-panel">
             <div className="panel-heading selected-heading">
-              <div><h2><Icon name="book" size={18} /> En tu horario</h2><p>Elige la sección de cada ramo</p></div>
+              <div><h2><Icon name="book" size={18} /> Ramos del horario</h2><p>Selecciona un ramo y una sección compatible</p></div>
               <span className="count-pill">{seleccion.length}</span>
             </div>
-            <div className="selected-course-list">
-              {cursosSeleccionados.length ? cursosSeleccionados.map(({ codigo, seccion }) => {
-                const tipos = [...new Set([
+            <div className="course-selection-rows">
+              {filasPlanificador.map((fila) => {
+                const codigo = fila.codigo;
+                const seccion = fila.seccion;
+                const tipos = seccion ? [...new Set([
                   ...seccion.horarios.map((horario) => obtenerTipoActividad(horario[2])),
                   ...(seccion.actividades_sin_horario || []).map((actividad) => obtenerTipoActividad(actividad.descripcion)),
-                ])];
+                ])] : [];
                 const otrosRamos = cursosSeleccionados
                   .filter((otro) => otro.codigo !== codigo)
                   .map((otro) => otro.seccion);
                 return (
-                  <article className="selected-course" key={codigo}>
-                    <div className="selected-course-title">
-                      <span className={`course-color course-color-${colorPorRamo(codigo)}`} />
-                      <div><h3>{seccion.nombre}</h3><span>{codigo}</span></div>
-                      <button className="icon-button remove-button" type="button" aria-label={`Quitar ${seccion.nombre}`} onClick={() => quitarRamo(codigo)}>
+                  <article className={`course-selection-row${seccion ? " has-course" : " is-empty"}`} key={fila.id}>
+                    <div className="course-selection-fields">
+                      <div className="selection-field ramo-field">
+                        <span className="selection-field-label">Ramo</span>
+                        <SelectorRamo
+                          cursos={cursos}
+                          codigoSeleccionado={codigo}
+                          codigoExcluir={codigo}
+                          obtenerDisponibilidad={obtenerDisponibilidad}
+                          onSelect={(nuevoCodigo) => seleccionarRamo(codigo, nuevoCodigo, fila.idFilaVacia)}
+                        />
+                      </div>
+                      <div className="selection-field section-field">
+                        <label className="selection-field-label" htmlFor={`section-${fila.id}`}>Sección</label>
+                        <select
+                          id={`section-${fila.id}`}
+                          className="section-select"
+                          value={seccion?.paquete || ""}
+                          disabled={!seccion}
+                          onChange={(evento) => cambiarSeccion(codigo, evento.target.value)}
+                        >
+                          <option value="" disabled>{seccion ? "Seleccionar sección" : "Elige un ramo"}</option>
+                          {seccion && ramosTotales[codigo].map((opcion) => {
+                            const conflicto = detectarTopesEntre(opcion, otrosRamos)[0];
+                            const detalle = conflicto
+                              ? `No disponible: ${conflicto.seccionB.nombre}, ${nombresDias[conflicto.dia]} ${aHora(conflicto.inicioTope)}-${aHora(conflicto.terminoTope)}`
+                              : `Disponible · ${obtenerDocente(opcion)}`;
+                            return (
+                              <option value={opcion.paquete} key={opcion.paquete} disabled={Boolean(conflicto)}>
+                                {opcion.seccion} · {opcion.categoria_paquete || "Paquete"} · {detalle}
+                              </option>
+                            );
+                          })}
+                        </select>
+                      </div>
+                      <button
+                        className="icon-button remove-button row-remove-button"
+                        type="button"
+                        aria-label={seccion ? `Quitar ${seccion.nombre}` : "Eliminar fila de ramo"}
+                        onClick={() => seccion
+                          ? quitarRamo(codigo)
+                          : setFilasVacias((actual) => actual.filter((item) => item.id !== fila.id))}
+                      >
                         <Icon name="close" size={17} />
                       </button>
                     </div>
-                    <label className="section-label" htmlFor={`section-${codigo}`}>Sección</label>
-                    <select
-                      id={`section-${codigo}`}
-                      className="section-select"
-                      value={seccion.paquete}
-                      onChange={(event) => cambiarSeccion(codigo, event.target.value)}
-                    >
-                      {ramosTotales[codigo].map((opcion) => {
-                        const conflicto = detectarTopesEntre(opcion, otrosRamos)[0];
-                        const detalle = conflicto
-                          ? `No disponible: ${conflicto.seccionB.nombre}, ${nombresDias[conflicto.dia]} ${aHora(conflicto.inicioTope)}-${aHora(conflicto.terminoTope)}`
-                          : `Disponible · ${obtenerDocente(opcion)}`;
-                        return (
-                          <option value={opcion.paquete} key={opcion.paquete} disabled={Boolean(conflicto)}>
-                            {opcion.seccion} · {opcion.categoria_paquete || "Paquete"} · {detalle}
-                          </option>
-                        );
-                      })}
-                    </select>
-                    {ramosTotales[codigo].some((opcion) => detectarTopesEntre(opcion, otrosRamos).length > 0) && (
-                      <p className="section-help">Las secciones incompatibles aparecen deshabilitadas e indican el ramo y tramo que generan el tope.</p>
-                    )}
-                    <div className="course-meta"><Icon name="clock" size={14} /> {obtenerDocente(seccion)}</div>
-                    <div className="activity-tags">
-                      {tipos.slice(0, 4).map((tipo) => <span key={tipo}>{tipo}</span>)}
-                      {tipos.length > 4 && <span>+{tipos.length - 4}</span>}
-                    </div>
-                    {seccion.actividades_sin_horario?.length > 0 && (
-                      <p className="no-time-note">Hay actividades sin horario publicado.</p>
+                    {seccion && (
+                      <div className="selection-row-details">
+                        <span className={`course-color course-color-${colorPorRamo(codigo)}`} />
+                        <span className="course-meta"><Icon name="clock" size={13} /> {obtenerDocente(seccion)}</span>
+                        <div className="activity-tags">
+                          {tipos.slice(0, 4).map((tipo) => <span key={tipo}>{tipo}</span>)}
+                          {tipos.length > 4 && <span>+{tipos.length - 4}</span>}
+                        </div>
+                        {seccion.actividades_sin_horario?.length > 0 && <p className="no-time-note">Hay actividades sin horario publicado.</p>}
+                      </div>
                     )}
                   </article>
                 );
-              }) : (
-                <div className="selected-empty">
-                  <span className="empty-hint-icon"><Icon name="book" size={20} /></span>
-                  <strong>Aún no agregas ramos</strong>
-                  <span>Busca una asignatura arriba y agrégala a tu semana.</span>
-                </div>
+              })}
+              {filasPlanificador.length === 0 && (
+                <div className="selection-rows-empty"><span className="empty-hint-icon"><Icon name="book" size={19} /></span><span>Agrega un ramo para empezar a construir tu semana.</span></div>
               )}
             </div>
+            <button className="add-course-row" type="button" onClick={agregarFilaVacia}><Icon name="plus" size={16} /> AGREGAR OTRO RAMO</button>
             {cursosSeleccionados.length > 0 && (
               <button className="text-action" type="button" onClick={explorarCombinaciones}>
                 Explorar combinaciones automáticas <span aria-hidden="true">→</span>
