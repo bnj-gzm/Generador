@@ -1,44 +1,62 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/router";
 import Horario from "../components/Horario";
 import InfoSeccion from "../components/InfoSeccion";
 import Icon from "../components/Icon";
 import generarHorarios from "../utils/generarHorarios";
 import ordenarHorariosSegunVentana from "../utils/ordenarHorariosSegunVentana";
+import FlujoPasos from "../components/FlujoPasos";
+import { usePerfilAcademico } from "../context/PerfilAcademicoContext";
 
 const Horarios = () => {
+  const router = useRouter();
+  const { perfil, cargado } = usePerfilAcademico();
   const [ramos, setRamos] = useState(null);
   const [carrera, setCarrera] = useState("informatica");
   const [combinacionActual, setCombinacionActual] = useState(0);
+  const [cargaTerminada, setCargaTerminada] = useState(false);
 
   useEffect(() => {
     try {
       const guardados = JSON.parse(window.localStorage.getItem("ramos"));
-      setRamos(Array.isArray(guardados) ? guardados.filter(Boolean) : []);
-      setCarrera(window.localStorage.getItem("carrera") || "informatica");
+      const carreraGuardada = window.localStorage.getItem("carrera") || "informatica";
+      const seleccionGuardada = JSON.parse(window.localStorage.getItem(`udp-planificador-${carreraGuardada}`) || "[]");
+      const tieneSeleccion = Array.isArray(seleccionGuardada) && seleccionGuardada.length > 0;
+      setRamos(tieneSeleccion && Array.isArray(guardados) ? guardados.filter(Boolean) : []);
+      setCarrera(carreraGuardada);
     } catch {
       setRamos([]);
     }
+    setCargaTerminada(true);
   }, []);
 
-  const combinaciones = useMemo(() => {
-    if (!ramos?.length) return [];
-    return ordenarHorariosSegunVentana(generarHorarios(ramos));
-  }, [ramos]);
+  useEffect(() => {
+    if (!cargado || !router.isReady || !cargaTerminada) return;
+    if (!perfil.mallaRevisada?.[perfil.carrera]) router.replace(`/malla?carrera=${perfil.carrera}`);
+    else if (carrera !== perfil.carrera) router.replace(`/selector?carrera=${perfil.carrera}`);
+    else if (!ramos?.length) router.replace(`/selector?carrera=${perfil.carrera}`);
+  }, [cargado, router.isReady, cargaTerminada, ramos, carrera, perfil.carrera, perfil.mallaRevisada]);
 
-  if (ramos === null) {
+  const combinaciones = useMemo(() => {
+    if (!ramos?.length || carrera !== perfil.carrera) return [];
+    return ordenarHorariosSegunVentana(generarHorarios(ramos));
+  }, [ramos, carrera, perfil.carrera]);
+
+  if (ramos === null || !cargado || !router.isReady || !cargaTerminada || !ramos.length || carrera !== perfil.carrera) {
     return <main className="app-page loading-page"><span className="loading-spinner" /> Preparando combinaciones...</main>;
   }
 
   if (!ramos.length || !combinaciones.length) {
     return (
-      <main className="app-page empty-results-page">
+    <main className="app-page empty-results-page">
+        <FlujoPasos activo={2} completados={[1]} />
         <div className="panel-card empty-results-card">
           <span className="empty-hint-icon"><Icon name="calendar" size={22} /></span>
           <p className="eyebrow">HORARIOS UDP</p>
           <h1>No encontramos una combinación sin topes</h1>
-          <p>Vuelve al planificador para cambiar una sección o revisar las asignaturas elegidas.</p>
-          <Link href={`/selector?carrera=${carrera}`}><a className="button button-primary">Volver al planificador</a></Link>
+          <p>Vuelve a la pantalla de generación para cambiar una sección o revisar las asignaturas elegidas.</p>
+          <Link href={`/selector?carrera=${carrera}`}><a className="button button-primary">Volver a generar horario</a></Link>
         </div>
       </main>
     );
@@ -49,13 +67,14 @@ const Horarios = () => {
 
   return (
     <main className="app-page results-page">
+      <FlujoPasos activo={2} completados={[1]} />
       <header className="app-topbar">
         <Link href={`/selector?carrera=${carrera}`}>
           <a className="brand-lockup"><span className="brand-mark"><Icon name="calendar" size={20} /></span><span><strong>Horario UDP</strong><small>Combinaciones compatibles</small></span></a>
         </Link>
         <div className="topbar-actions">
           <button className="button button-subtle no-print" type="button" onClick={() => window.print()}><Icon name="printer" /> Imprimir</button>
-          <Link href={`/selector?carrera=${carrera}`}><a className="button button-primary no-print"><Icon name="arrow" /> Planificador</a></Link>
+          <Link href={`/selector?carrera=${carrera}`}><a className="button button-primary no-print"><Icon name="arrow" /> Editar selección</a></Link>
         </div>
       </header>
 

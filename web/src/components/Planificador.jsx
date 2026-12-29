@@ -7,6 +7,9 @@ import { detectarTopesEntre } from "../utils/detectarTopes";
 import CalendarioSemanal from "./CalendarioSemanal";
 import Icon from "./Icon";
 import SelectorRamo from "./SelectorRamo";
+import FlujoPasos from "./FlujoPasos";
+import { usePerfilAcademico } from "../context/PerfilAcademicoContext";
+import { normalizarCodigoCurricular } from "../utils/estadoAcademico";
 
 const obtenerTipoActividad = (descripcion) => {
   if (/cátedra/i.test(descripcion)) return "Cátedra";
@@ -62,16 +65,19 @@ const nombresDias = {
 };
 
 const aHora = (minutos) => `${String(Math.floor(minutos / 60)).padStart(2, "0")}:${String(minutos % 60).padStart(2, "0")}`;
-
 const Planificador = ({ modo = "planificador" }) => {
   const router = useRouter();
-  const carrera =
-    typeof router.query.carrera === "string" ? router.query.carrera : "informatica";
+  const carreraSolicitada = typeof router.query.carrera === "string" ? router.query.carrera : null;
+  const codigoConsulta = typeof router.query.ramo === "string" ? router.query.ramo : null;
+  const { perfil, avanceAcademico, actualizarPerfil, cargado } = usePerfilAcademico();
+  const [mostrarTodaOferta, setMostrarTodaOferta] = useState(false);
+  const carrera = perfil.carrera;
   const [, , ramosTotales] = useRamos(carrera);
   const [seleccion, setSeleccion] = useState([]);
   const [filasVacias, setFilasVacias] = useState([]);
   const [carreraCargada, setCarreraCargada] = useState(null);
   const [mostrarConfirmacionLimpieza, setMostrarConfirmacionLimpieza] = useState(false);
+  const consultaAplicada = useRef(null);
   const siguienteFilaVacia = useRef(1);
   const cursos = useMemo(
     () => Object.keys(ramosTotales).map((codigo) => ({
@@ -80,6 +86,36 @@ const Planificador = ({ modo = "planificador" }) => {
       secciones: ramosTotales[codigo],
     })),
     [carrera]
+  );
+
+  useEffect(() => {
+    if (carreraSolicitada && carreraSolicitada !== perfil.carrera) {
+      actualizarPerfil({ carrera: carreraSolicitada, semestreIngreso: 1, semestreActual: 1 });
+    }
+  }, [carreraSolicitada]);
+
+  useEffect(() => {
+    if (!cargado || !router.isReady || (carreraSolicitada && carreraSolicitada !== perfil.carrera)) return;
+    if (!perfil.mallaRevisada?.[carrera]) router.replace(`/malla?carrera=${carrera}`);
+  }, [cargado, router.isReady, carrera, perfil.mallaRevisada, carreraSolicitada]);
+
+  const mapaCurricular = avanceAcademico.ramos;
+  const cursosConEstado = cursos.map((curso) => {
+    const curricular = avanceAcademico.porCodigoOferta[normalizarCodigoCurricular(curso.codigo)];
+    const evaluacion = curricular || { estado: "validar", faltantes: [] };
+    const faltantesNombres = evaluacion.faltantes.map((codigo) => mapaCurricular.find((ramo) => normalizarCodigoCurricular(ramo.codigo) === normalizarCodigoCurricular(codigo))?.nombre || codigo);
+    return { ...curso, nombre: curricular?.nombre || curso.nombre, codigoCurricular: curricular?.codigo, semestre: curricular?.semestre, esCfg: Boolean(curricular?.esCfg) || /^CFG\d/i.test(curso.codigo), esIngles: Boolean(curricular?.esIngles) || /^CIG\d/i.test(curso.codigo) || /^CIG-/i.test(curricular?.codigo || ""), esElectivo: Boolean(curricular?.esElectivo), motivoValidacion: curricular?.motivoValidacion, motivoBloqueo: evaluacion.motivoBloqueo, creditos: curso.secciones[0]?.creditos_asignatura ?? curricular?.creditos, estadoAcademico: evaluacion.estado, faltantes: evaluacion.faltantes, faltantesNombres };
+  });
+  const cursosFiltrados = mostrarTodaOferta
+    ? cursosConEstado.filter((curso) => curso.estadoAcademico !== "aprobado")
+    : cursosConEstado.filter((curso) => ["pendiente", "habilitado", "adelantable"].includes(curso.estadoAcademico) || ((curso.esElectivo || curso.esIngles) && curso.estadoAcademico === "validar"));
+  const cfgPoolAvailable = cursosConEstado.some((curso) => curso.esCfg && ["pendiente", "habilitado", "adelantable"].includes(curso.estadoAcademico));
+  const electivePoolAvailable = cursosConEstado.some((curso) => curso.esElectivo && ["pendiente", "habilitado", "adelantable"].includes(curso.estadoAcademico));
+  const ramosElegiblesSinOferta = mapaCurricular.filter((ramo) =>
+    ["pendiente", "habilitado", "adelantable"].includes(ramo.estado) &&
+    !(cfgPoolAvailable && /^CFG-\d+$/i.test(ramo.codigo || "")) &&
+    !(electivePoolAvailable && /electivo profesional/i.test(ramo.nombre || "")) &&
+    !Object.keys(ramosTotales).some((codigo) => normalizarCodigoCurricular(codigo) === normalizarCodigoCurricular(ramo.codigoOferta))
   );
 
   useEffect(() => {
@@ -107,13 +143,32 @@ const Planificador = ({ modo = "planificador" }) => {
     }
   }, [seleccion, carrera, carreraCargada]);
 
+  useEffect(() => {
+    if (carreraCargada !== carrera || !perfil) return;
+    const permitidos = new Set(cursosConEstado.filter((curso) => ["pendiente", "habilitado", "adelantable"].includes(curso.estadoAcademico)).map((curso) => curso.codigo));
+    setSeleccion((actual) => actual.filter((item) => permitidos.has(item.codigo)));
+  }, [perfil, carrera, carreraCargada]);
+
   const cursosSeleccionados = seleccion
     .map((item) => ({
       codigo: item.codigo,
+      nombre: cursosConEstado.find((curso) => curso.codigo === item.codigo)?.nombre,
       seccion: ramosTotales[item.codigo]?.find((opcion) => opcion.paquete === item.paquete),
     }))
-    .filter((item) => item.seccion);
+    .filter((item) => item.seccion)
+    .map((item) => ({ ...item, seccion: { ...item.seccion, nombre: item.nombre || item.seccion.nombre } }));
   const secciones = cursosSeleccionados.map((item) => item.seccion);
+  useEffect(() => {
+    if (!codigoConsulta || carreraCargada !== carrera || consultaAplicada.current === codigoConsulta) return;
+    const cursoCurricular = cursosConEstado.find((item) => normalizarCodigoCurricular(item.codigo) === normalizarCodigoCurricular(codigoConsulta) || normalizarCodigoCurricular(item.codigoCurricular) === normalizarCodigoCurricular(codigoConsulta));
+    const curso = cursos.find((item) => item.codigo === cursoCurricular?.codigo);
+    if (!curso || !cursoCurricular || !["pendiente", "habilitado", "adelantable"].includes(cursoCurricular.estadoAcademico)) return;
+    const seccion = curso.secciones.find((opcion) => detectarTopesEntre(opcion, cursosSeleccionados.map((item) => item.seccion)).length === 0);
+    if (!seccion) return;
+    setSeleccion((actual) => actual.some((item) => item.codigo === curso.codigo) ? actual : [...actual, { codigo: curso.codigo, paquete: seccion.paquete }]);
+    setFilasVacias((actual) => actual.length ? actual.slice(1) : actual);
+    consultaAplicada.current = codigoConsulta;
+  }, [codigoConsulta, carreraCargada, carrera, cursos, cursosConEstado, cursosSeleccionados]);
   const topes = detectarTopes(secciones);
   const resumenTopes = agruparTopes(topes);
   const filasPlanificador = [
@@ -126,7 +181,9 @@ const Planificador = ({ modo = "planificador" }) => {
       .map((item) => item.seccion);
     return {
       duplicado: seleccion.some((item) => item.codigo === curso.codigo && item.codigo !== codigoExcluir),
-      cantidad: curso.secciones.filter((opcion) => detectarTopesEntre(opcion, otrasSecciones).length === 0).length,
+      cantidad: curso.estadoAcademico === "bloqueado" || curso.estadoAcademico === "validar"
+        ? 0
+        : curso.secciones.filter((opcion) => detectarTopesEntre(opcion, otrasSecciones).length === 0).length,
     };
   };
 
@@ -194,7 +251,7 @@ const Planificador = ({ modo = "planificador" }) => {
   const explorarCombinaciones = () => {
     window.localStorage.setItem(
       "ramos",
-      JSON.stringify(cursosSeleccionados.map((item) => ramosTotales[item.codigo]))
+      JSON.stringify(cursosSeleccionados.map((item) => ramosTotales[item.codigo].map((seccion) => ({ ...seccion, nombre: item.nombre || seccion.nombre }))))
     );
     window.localStorage.setItem("carrera", carrera);
     router.push("/horarios");
@@ -203,8 +260,11 @@ const Planificador = ({ modo = "planificador" }) => {
   const nombreCarrera =
     carrera === "obras_civiles" ? "Ingeniería Civil en Obras Civiles" : "Ingeniería Civil en Informática y Telecomunicaciones";
 
+  if (!cargado || !router.isReady || (carreraSolicitada && carreraSolicitada !== perfil.carrera) || !perfil.mallaRevisada?.[carrera]) return <main className="app-page loading-page"><span className="loading-spinner" /> Abriendo el paso de planificación…</main>;
+
   return (
-    <main className="app-page planner-page">
+    <main className={`app-page planner-page${modo === "planificador" ? " selection-mode" : ""}`}>
+      <FlujoPasos activo={2} completados={[1]} />
       <header className="app-topbar">
         <Link href="/carreras">
           <a className="brand-lockup" aria-label="Cambiar carrera">
@@ -213,6 +273,7 @@ const Planificador = ({ modo = "planificador" }) => {
           </a>
         </Link>
         <div className="topbar-actions">
+          <Link href={`/malla?carrera=${carrera}`}><a className="button button-subtle">Volver a la malla</a></Link>
           <span className="save-indicator"><span className="save-dot" /> Guardado en este navegador</span>
           <button className="button button-subtle" type="button" onClick={() => window.print()}>
             <Icon name="download" /> <span>Guardar PDF</span>
@@ -222,9 +283,9 @@ const Planificador = ({ modo = "planificador" }) => {
 
       <section className="planner-heading">
         <div>
-          <p className="eyebrow">{modo === "simulador" ? "SIMULADOR SEMESTRAL · UDP" : "PLANIFICADOR SEMESTRAL · UDP"}</p>
-          <h1>{modo === "simulador" ? "Prueba tu horario" : "Arma tu semana"}</h1>
-          <p className="page-lede">Agrega asignaturas y cambia de sección. El calendario se actualiza al instante.</p>
+          <p className="eyebrow">{modo === "simulador" ? "SIMULADOR SEMESTRAL · UDP" : "PASO 2 · GENERADOR DE HORARIOS · UDP"}</p>
+          <h1>{modo === "simulador" ? "Prueba tu horario" : "Selecciona asignaturas y arma tu semana"}</h1>
+          <p className="page-lede">Elige ramos pendientes, habilitados o adelantables que tengan secciones en la oferta.</p>
         </div>
         <div className="planner-heading-actions">
           <button className="button button-quiet" type="button" onClick={limpiarHorario} disabled={!seleccion.length}>
@@ -232,6 +293,18 @@ const Planificador = ({ modo = "planificador" }) => {
           </button>
           <span className="selection-count"><strong>{seleccion.length}</strong> asignatura{seleccion.length === 1 ? "" : "s"}</span>
         </div>
+      </section>
+
+      <section className="academic-availability panel-card" aria-label="Asignaturas disponibles para tu avance curricular">
+        <div className="academic-availability-heading"><div><p className="eyebrow">PERFIL ACADÉMICO · {perfil.semestreActual}° SEMESTRE</p><h2>Asignaturas disponibles para tu avance curricular</h2><p>Habilitación por prerrequisitos de la malla; los ramos sin correspondencia curricular requieren validación.</p></div><Link href={`/malla?carrera=${carrera}`}><a className="text-action">Editar perfil y malla →</a></Link></div>
+        <div className="academic-status-grid">
+          {["pendiente", "habilitado", "adelantable", "bloqueado", "validar"].map((estado) => <div className={`academic-status-card status-${estado}`} key={estado}><span>{estado === "pendiente" ? "Ramos pendientes" : estado === "habilitado" ? "Habilitados del semestre" : estado === "adelantable" ? "Adelantables" : estado === "bloqueado" ? "Bloqueados" : "Malla por validar"}</span><strong>{cursosConEstado.filter((curso) => curso.estadoAcademico === estado).length}</strong></div>)}
+        </div>
+        {!mapaCurricular.length && <p className="academic-warning">No hay una malla curricular validada para esta carrera. La oferta de cursos no se habilita automáticamente.</p>}
+        {!!cursosConEstado.filter((curso) => curso.estadoAcademico === "validar").length && <p className="academic-warning">{cursosConEstado.filter((curso) => curso.estadoAcademico === "validar").length} asignaturas de la oferta no tienen coincidencia exacta con la malla cargada y requieren validación antes de habilitarse.</p>}
+        {!!cursosConEstado.filter((curso) => curso.estadoAcademico === "bloqueado").length && <p className="academic-warning">Bloqueados por prerrequisitos: {cursosConEstado.filter((curso) => curso.estadoAcademico === "bloqueado").slice(0, 5).map((curso) => `${curso.codigo} (falta ${curso.faltantesNombres.join(", ")})`).join(" · ")}</p>}
+        {!!ramosElegiblesSinOferta.length && <div className="academic-warning"><strong>Habilitados por la malla, sin secciones en esta oferta:</strong>{[...new Set(ramosElegiblesSinOferta.map((ramo) => ramo.semestre))].sort((a, b) => a - b).map((semestre) => <p className="availability-missing-term" key={semestre}>Semestre {semestre}: {ramosElegiblesSinOferta.filter((ramo) => ramo.semestre === semestre).map((ramo) => ramo.nombre).join(", ")}</p>)}</div>}
+        <label className="academic-all-toggle"><input type="checkbox" checked={mostrarTodaOferta} onChange={(event) => setMostrarTodaOferta(event.target.checked)} /> Explorar toda la oferta académica cargada</label>
       </section>
 
       <div className={`planner-layout${topes.length ? " has-conflicts" : ""}`}>
@@ -295,7 +368,7 @@ const Planificador = ({ modo = "planificador" }) => {
                       <div className="selection-field ramo-field">
                         <span className="selection-field-label">Ramo</span>
                         <SelectorRamo
-                          cursos={cursos}
+                          cursos={cursosFiltrados}
                           codigoSeleccionado={codigo}
                           codigoExcluir={codigo}
                           obtenerDisponibilidad={obtenerDisponibilidad}
@@ -355,7 +428,7 @@ const Planificador = ({ modo = "planificador" }) => {
               )}
             </div>
             <button className="add-course-row" type="button" onClick={agregarFilaVacia}><Icon name="plus" size={16} /> AGREGAR OTRO RAMO</button>
-            {cursosSeleccionados.length > 0 && (
+            {modo !== "planificador" && cursosSeleccionados.length > 0 && (
               <button className="text-action" type="button" onClick={explorarCombinaciones}>
                 Explorar combinaciones automáticas <span aria-hidden="true">→</span>
               </button>
@@ -363,7 +436,8 @@ const Planificador = ({ modo = "planificador" }) => {
           </section>
         </aside>
       </div>
-      <footer className="planner-footer"><span>Planificador de horarios UDP</span><Link href="/carreras"><a>Cambiar carrera</a></Link></footer>
+      {modo === "planificador" && <div className="planner-stage-actions"><Link href={`/malla?carrera=${carrera}`}><a className="button button-subtle">← Volver a la malla</a></Link><button className="button button-primary" type="button" disabled={!seleccion.length} onClick={explorarCombinaciones}>Ver horarios compatibles <span aria-hidden="true">→</span></button></div>}
+      <footer className="planner-footer"><span>Generador de horarios UDP</span><Link href="/malla"><a>Volver a la malla</a></Link></footer>
       {mostrarConfirmacionLimpieza && (
         <div className="dialog-backdrop" role="presentation" onMouseDown={(event) => {
           if (event.target === event.currentTarget) setMostrarConfirmacionLimpieza(false);

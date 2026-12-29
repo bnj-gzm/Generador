@@ -1,0 +1,9 @@
+# Malla Interactiva UDP
+
+`data_INF.json` adapta los datos curriculares publicados por el proyecto [open-source-udp/malla-interactiva](https://github.com/open-source-udp/malla-interactiva), con su estructura por semestre y campos de nombre, código, créditos, categoría y prerrequisitos.
+
+El repositorio de referencia indica licencia MIT. La integración conserva atribución en la interfaz. Los colores de `colors_INF.json` se adaptaron a la identidad visual de Generador de Horarios UDP.
+
+`data_OBR.json` transcribe las 54 asignaturas y sus semestres de la malla UDP de Obras Civiles 2020 adjunta. El documento no publica códigos ni créditos por ramo y no incluye relaciones de prerrequisitos legibles para esta integración. Esos campos se representan como pendientes; la lógica del generador no habilita estos cursos hasta que se incorporen datos oficiales validados.
+
+La oferta de inglés de Informática se cruza con la malla mediante las equivalencias de perfil B1/B1+ publicadas por el Programa de Inglés UDP y los prefijos de paquete: `CIG-1012` con `CIG1002` (paquetes `CIG1012`), `CIG-1013` con `CIG1003` (paquetes `CIG1013`) y `CIG-1014` con `CIG1014`. En Obras Civiles, la malla 2020 usa los códigos `FIC-1001` a `FIC-1003`. La carga actual no contiene esos códigos FIC ni se encontró una tabla oficial de equivalencia directa FIC→CIG; por eso el cruce operativo de esos tres ramos se registró por orden de nivel y código de paquete de las secciones (`FIC-1001`→`CIG1002`/paquete `CIG1012`, `FIC-1002`→`CIG1003`/paquete `CIG1013`, `FIC-1003`→`CIG1014`). Esta asociación permite consumir las secciones reales, pero requiere validación académica formal de la equivalencia de códigos FIC. La secuencia curricular configurada aquí corresponde a la malla Obras Civiles 2020 solicitada; el catálogo UDP del programa CIG 2026 publica para esa carrera la secuencia desde IV a VI, por lo que los planes deben distinguirse por año.

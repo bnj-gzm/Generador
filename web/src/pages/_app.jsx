@@ -1,6 +1,7 @@
 import Head from "next/head";
 import "../assets/styles/App.css";
 import "../assets/styles/index.css";
+import { PerfilAcademicoProvider } from "../context/PerfilAcademicoContext";
 
 const MyApp = ({ Component, pageProps }) => (
   <>
@@ -13,7 +14,7 @@ const MyApp = ({ Component, pageProps }) => (
         content="Planifica tu horario UDP con secciones, ayudantías y laboratorios en un calendario semanal interactivo."
       />
     </Head>
-    <Component {...pageProps} />
+    <PerfilAcademicoProvider><Component {...pageProps} /></PerfilAcademicoProvider>
   </>
 );
 

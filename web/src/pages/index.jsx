@@ -27,7 +27,7 @@ const Home = () => (
         <h1>Que tu semana <em>encaje.</em></h1>
         <p>Explora secciones, ordena tus ramos y mira cómo toma forma tu semana. Los topes se revisan al momento de elegir.</p>
         <div className="landing-actions">
-          <Link href="/carreras"><a className="button button-primary">Abrir planificador <span aria-hidden="true">→</span></a></Link>
+          <Link href="/carreras"><a className="button button-primary">Comenzar planificación <span aria-hidden="true">→</span></a></Link>
         </div>
         <div className="landing-note"><Icon name="check" size={17} /> Oferta académica cargada para cada carrera.</div>
       </div>

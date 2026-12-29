@@ -2,6 +2,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import Icon from "../components/Icon";
+import { usePerfilAcademico } from "../context/PerfilAcademicoContext";
 
 const carreras = [
   { id: "informatica", nombre: "Ingeniería Civil en Informática y Telecomunicaciones" },
@@ -11,11 +12,14 @@ const carreras = [
 const Carreras = () => {
   const router = useRouter();
   const [carrera, setCarrera] = useState("");
-  const modo = router.query.modo === "simulador" ? "simulador" : "selector";
+  const { actualizarPerfil } = usePerfilAcademico();
 
   const handleSubmit = (event) => {
     event.preventDefault();
-    if (carrera) router.push(`/${modo}?carrera=${carrera}`);
+    if (carrera) {
+      actualizarPerfil({ carrera, semestreIngreso: 1, semestreActual: 1 });
+      router.push(`/malla?carrera=${carrera}`);
+    }
   };
 
   return (
@@ -23,8 +27,8 @@ const Carreras = () => {
       <section className="career-card panel-card">
         <Link href="/"><a className="brand-lockup career-brand"><span className="brand-mark"><Icon name="calendar" size={20} /></span><span><strong>Horario UDP</strong><small>Planificador académico</small></span></a></Link>
         <p className="eyebrow" style={{ marginTop: 28 }}>UNIVERSIDAD DIEGO PORTALES</p>
-        <h1>¿Qué carrera vas a planificar?</h1>
-        <p>Elige una oferta para abrir sus asignaturas y ramos de Formación General.</p>
+        <h1>Elige tu carrera</h1>
+        <p>Al continuar se cargarán su malla curricular y la oferta disponible para armar tu horario.</p>
         <form className="career-form" onSubmit={handleSubmit}>
           <label htmlFor="carrera">Carrera</label>
           <select className="career-select" id="carrera" value={carrera} onChange={(event) => setCarrera(event.target.value)} required>

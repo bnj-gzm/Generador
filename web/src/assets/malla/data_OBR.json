@@ -1,0 +1,514 @@
+{
+  "s1": [
+    [
+      "INTRODUCCIÓN AL ÁLGEBRA",
+      "CBM-1000",
+      12,
+      "CB",
+      []
+    ],
+    [
+      "INTRODUCCIÓN AL CÁLCULO",
+      "CBM-1001",
+      12,
+      "CB",
+      []
+    ],
+    [
+      "Química",
+      "CBQ-1000",
+      10,
+      "CB",
+      []
+    ],
+    [
+      "Programación",
+      "CIT-1000",
+      10,
+      "CI",
+      []
+    ],
+    [
+      "INTRODUCCIÓN A LA INGENIERÍA",
+      "FIC-1000",
+      8,
+      "INT",
+      []
+    ]
+  ],
+  "s2": [
+    [
+      "ÁLGEBRA LINEAL",
+      "CBM-1002",
+      10,
+      "CB",
+      [
+        "CBM-1000"
+      ]
+    ],
+    [
+      "CÁLCULO DIFERENCIAL E INTEGRAL",
+      "CBM-1003",
+      10,
+      "CB",
+      [
+        "CBM-1001"
+      ]
+    ],
+    [
+      "Mecánica",
+      "CBF-1000",
+      12,
+      "CB",
+      [
+        "CBM-1001"
+      ]
+    ],
+    [
+      "Ingeniería de Materiales",
+      "COC-2001",
+      10,
+      "CI",
+      [
+        "CBQ-1000"
+      ]
+    ],
+    [
+      "CFG",
+      "CFG-1",
+      8,
+      "INT",
+      []
+    ]
+  ],
+  "s3": [
+    [
+      "ECUACIONES DIFERENCIALES",
+      "CBM-1005",
+      10,
+      "CB",
+      [
+        "CBM-1002",
+        "CBM-1003"
+      ]
+    ],
+    [
+      "CÁLCULO EN VARIAS VARIABLES",
+      "CBM-1006",
+      10,
+      "CB",
+      [
+        "CBM-1003"
+      ]
+    ],
+    [
+      "Calor y Ondas",
+      "CBF-1001",
+      12,
+      "CB",
+      [
+        "CBM-1003",
+        "CBF-1000"
+      ]
+    ],
+    [
+      "Estática",
+      "COC-2100",
+      10,
+      "CI",
+      [
+        "CBM-1003",
+        "CBF-1000"
+      ]
+    ],
+    [
+      "CFG",
+      "CFG-2",
+      8,
+      "INT",
+      []
+    ],
+    [
+      "Inglés I",
+      "FIC-1001",
+      8,
+      "INT",
+      []
+    ]
+  ],
+  "s4": [
+    [
+      "Probabilidad y Estadística",
+      "CBE-2000",
+      10,
+      "CB",
+      [
+        "CBM-1003"
+      ]
+    ],
+    [
+      "Mecánica de Fluidos",
+      "COC-2200",
+      10,
+      "CI",
+      [
+        "COC-2100"
+      ]
+    ],
+    [
+      "Electricidad y Magnetismo",
+      "CBF-1002",
+      12,
+      "CB",
+      [
+        "CBM-1005",
+        "CBM-1006"
+      ]
+    ],
+    [
+      "Mecánica de Sólidos",
+      "COC-2101",
+      10,
+      "CI",
+      [
+        "COC-2100"
+      ]
+    ],
+    [
+      "Edificación",
+      "COC-2002",
+      10,
+      "CI",
+      [
+        "COC-2001"
+      ]
+    ],
+    [
+      "Inglés II",
+      "FIC-1002",
+      8,
+      "INT",
+      []
+    ]
+  ],
+  "s5": [
+    [
+      "Optimización",
+      "CII-2750",
+      10,
+      "CI",
+      [
+        "CBM-1002",
+        "CBM-1006"
+      ]
+    ],
+    [
+      "Hidráulica",
+      "COC-2201",
+      10,
+      "IA",
+      [
+        "CBM-1002",
+        "CBM-1006"
+      ]
+    ],
+    [
+      "Topografía",
+      "COC-2000",
+      10,
+      "IA",
+      [
+        "COC-2002"
+      ]
+    ],
+    [
+      "Análisis Estructural",
+      "COC-2102",
+      10,
+      "CI",
+      [
+        "COC-2101"
+      ]
+    ],
+    [
+      "CFG",
+      "CFG-3",
+      8,
+      "INT",
+      []
+    ],
+    [
+      "Inglés III",
+      "FIC-1003",
+      8,
+      "INT",
+      [
+        "FIC-1002"
+      ]
+    ]
+  ],
+  "s6": [
+    [
+      "Introducción a la Economía",
+      "CII-2000",
+      10,
+      "CI",
+      [
+        "CBM-1006"
+      ]
+    ],
+    [
+      "Ingeniería Ambiental",
+      "COC-2203",
+      10,
+      "IA",
+      [
+        "CBQ-1000"
+      ]
+    ],
+    [
+      "Tecnología del Hormigón",
+      "COC-2003",
+      10,
+      "IA",
+      [
+        "CBE-2000",
+        "COC-2002"
+      ]
+    ],
+    [
+      "Diseño Estructural",
+      "COC-2103",
+      10,
+      "CI",
+      [
+        "COC-2102"
+      ]
+    ],
+    [
+      "Seminario de Ciencias de la Ingeniería",
+      "COC-2300",
+      10,
+      "CI",
+      []
+    ],
+    [
+      "Práctica I",
+      "P-1",
+      12,
+      "INT",
+      [
+        "COC-2201",
+        "COC-2102",
+        "COC-2003"
+      ]
+    ]
+  ],
+  "s7": [
+    [
+      "Mecánica de Suelos",
+      "COC-2104",
+      10,
+      "IA",
+      [
+        "COC-2200",
+        "COC-2102"
+      ]
+    ],
+    [
+      "Hidrología",
+      "COC-2204",
+      10,
+      "IA",
+      [
+        "CBE-2000",
+        "COC-2201"
+      ]
+    ],
+    [
+      "Administración de Proyectos Civiles",
+      "COC-2004",
+      10,
+      "CI",
+      [
+        "COC-2002",
+        "CII-2000"
+      ]
+    ],
+    [
+      "Diseño en Hormigón",
+      "COC-2105",
+      10,
+      "IA",
+      [
+        "COC-2103"
+      ]
+    ],
+    [
+      "CFG",
+      "CFG-4",
+      8,
+      "INT",
+      []
+    ]
+  ],
+  "s8": [
+    [
+      "Fundaciones",
+      "COC-2106",
+      10,
+      "IA",
+      [
+        "COC-2104"
+      ]
+    ],
+    [
+      "Hidráulica Urbana",
+      "COC-2205",
+      10,
+      "IA",
+      [
+        "COC-2204"
+      ]
+    ],
+    [
+      "Planificación de Proyectos",
+      "COC-2005",
+      10,
+      "CI",
+      [
+        "COC-2004"
+      ]
+    ],
+    [
+      "Diseño en Acero",
+      "COC-2107",
+      10,
+      "IA",
+      [
+        "COC-2103"
+      ]
+    ],
+    [
+      "Ingeniería Sísmica",
+      "COC-3100",
+      10,
+      "IA",
+      [
+        "COC-2105"
+      ]
+    ],
+    [
+      "Práctica II",
+      "P-2",
+      12,
+      "INT",
+      [
+        "COC-2106",
+        "COC-2205",
+        "COC-2005",
+        "COC-2107",
+        "COC-3100"
+      ]
+    ]
+  ],
+  "s9": [
+    [
+      "BIM",
+      "COC-33XX",
+      10,
+      "IA",
+      [
+        "COC-2105",
+        "COC-2205"
+      ],
+      "oocc-bim"
+    ],
+    [
+      "Ingeniería de Costos",
+      "COC-3000",
+      10,
+      "IA",
+      [
+        "COC-2005"
+      ]
+    ],
+    [
+      "Electivo Profesional",
+      "COC-34XX",
+      10,
+      "IA",
+      null,
+      "oocc-electivo-48"
+    ],
+    [
+      "Electivo Profesional",
+      "COC-35XX",
+      10,
+      "IA",
+      null,
+      "oocc-electivo-49"
+    ],
+    [
+      "Electivo Profesional",
+      "COC-36XX",
+      10,
+      "IA",
+      null,
+      "oocc-electivo-50"
+    ]
+  ],
+  "s10": [
+    [
+      "Taller de Proyectos",
+      "COC-33XX",
+      12,
+      "IA",
+      null,
+      "oocc-taller"
+    ],
+    [
+      "Diseño de Caminos",
+      "COC-3001",
+      10,
+      "IA",
+      [
+        "COC-2104",
+        "COC-2105"
+      ]
+    ],
+    [
+      "Electivo Profesional",
+      "COC-34XY",
+      10,
+      "IA",
+      null,
+      "oocc-electivo-53"
+    ],
+    [
+      "Electivo Profesional",
+      "COC-35XY",
+      10,
+      "IA",
+      null,
+      "oocc-electivo-54"
+    ],
+    [
+      "Electivo Profesional",
+      "COC-36XY",
+      10,
+      "IA",
+      null,
+      "oocc-electivo-55"
+    ]
+  ],
+  "s11": [
+    [
+      "Actividad de titulación",
+      "COC-END",
+      50,
+      "IA",
+      null
+    ]
+  ]
+}

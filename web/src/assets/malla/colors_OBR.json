@@ -1,0 +1,6 @@
+{
+  "CB": ["#9BD4FF", "Ciencias Básicas"],
+  "CI": ["#D6F5D1", "Ciencias de la Ingeniería"],
+  "INT": ["#F8C890", "Interdisciplinaria"],
+  "IA": ["#FDF277", "Ingeniería Aplicada"]
+}

@@ -21,9 +21,26 @@ const SelectorRamo = ({
     const criterio = limpiarTexto(busqueda.trim());
     if (!criterio) return cursos;
     return cursos.filter((curso) =>
-      limpiarTexto(`${curso.codigo} ${curso.nombre}`).includes(criterio)
+      limpiarTexto(`${curso.codigo} ${curso.codigoCurricular || ""} ${curso.nombre}`).includes(criterio)
     );
   }, [busqueda, cursos]);
+  const cursosAgrupados = useMemo(() => {
+    const categorias = new Map();
+    cursosFiltrados.forEach((curso) => {
+      const categoria = curso.esCfg ? "CFG" : curso.esIngles ? "INGLÉS" : curso.esElectivo ? "ELECTIVOS" : "ASIGNATURAS OBLIGATORIAS";
+      const semestre = Number(curso.semestre);
+      const etiqueta = categoria === "ASIGNATURAS OBLIGATORIAS" && Number.isFinite(semestre) && semestre > 0 ? `Semestre ${semestre}` : "";
+      if (!categorias.has(categoria)) categorias.set(categoria, new Map());
+      const grupos = categorias.get(categoria);
+      if (!grupos.has(etiqueta)) grupos.set(etiqueta, []);
+      grupos.get(etiqueta).push(curso);
+    });
+    const orden = ["ASIGNATURAS OBLIGATORIAS", "INGLÉS", "ELECTIVOS", "CFG"];
+    return orden.filter((categoria) => categorias.has(categoria)).map((categoria) => ({
+      categoria,
+      grupos: [...categorias.get(categoria).entries()].sort(([a], [b]) => Number(a.replace("Semestre ", "")) - Number(b.replace("Semestre ", ""))).map(([etiqueta, ramos]) => ({ etiqueta, ramos })),
+    }));
+  }, [cursosFiltrados]);
 
   useEffect(() => {
     if (abierto) busquedaRef.current?.focus();
@@ -82,11 +99,12 @@ const SelectorRamo = ({
             />
           </label>
           <div className="ramo-combobox-list" role="listbox" aria-label="Ramos disponibles">
-            {cursosFiltrados.map((curso) => {
+            {cursosAgrupados.map(({ categoria, grupos }) => <section className={`ramo-combobox-category is-${categoria.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z]+/g, "-")}`} key={categoria}><span className="ramo-combobox-category-label">{categoria}</span>{grupos.map(({ etiqueta, ramos }) => <div className="ramo-combobox-group" key={etiqueta || categoria}>{etiqueta && <span className="ramo-combobox-group-label">{etiqueta}</span>}{ramos.map((curso) => {
               const disponibilidad = obtenerDisponibilidad(curso, codigoExcluir);
               const yaSeleccionado = codigoExcluir !== curso.codigo && disponibilidad.duplicado;
               const sinSecciones = disponibilidad.cantidad === 0;
-              const deshabilitado = yaSeleccionado || sinSecciones;
+              const deshabilitado = yaSeleccionado || sinSecciones || curso.estadoAcademico === "bloqueado" || curso.estadoAcademico === "validar";
+              const estadoAcademico = curso.estadoAcademico === "adelantable" ? "Adelantable" : curso.estadoAcademico === "pendiente" ? "Pendiente" : curso.estadoAcademico === "habilitado" ? "Habilitado" : curso.estadoAcademico === "bloqueado" ? curso.motivoBloqueo || `Bloqueado · falta ${(curso.faltantesNombres || curso.faltantes).join(", ")}` : curso.estadoAcademico === "validar" ? "Requiere validación" : "";
               return (
                 <button
                   type="button"
@@ -94,16 +112,17 @@ const SelectorRamo = ({
                   aria-selected={curso.codigo === codigoSeleccionado}
                   className="ramo-combobox-option"
                   key={curso.codigo}
+                  title={curso.motivoValidacion || ""}
                   disabled={deshabilitado}
                   onClick={() => seleccionar(curso)}
                 >
-                  <span className="ramo-option-copy"><strong>{curso.nombre}</strong><small>{curso.codigo}</small></span>
+                  <span className="ramo-option-copy"><strong>{curso.nombre}</strong><small>{curso.codigo}{curso.esIngles && curso.codigoCurricular ? ` · malla ${curso.codigoCurricular}` : ""}{curso.creditos ? ` · ${curso.creditos} créditos` : ""}</small></span>
                   <span className={`ramo-option-status${deshabilitado ? " unavailable" : ""}`}>
-                    {yaSeleccionado ? "Ya agregado" : sinSecciones ? "Sin secciones compatibles" : `${disponibilidad.cantidad} secciones`}
+                    {yaSeleccionado ? "Ya agregado" : curso.estadoAcademico === "bloqueado" ? estadoAcademico : curso.estadoAcademico === "validar" ? estadoAcademico : sinSecciones ? "Sin secciones compatibles" : `${estadoAcademico ? `${estadoAcademico} · ` : ""}${disponibilidad.cantidad} secciones`}
                   </span>
                 </button>
               );
-            })}
+            })}</div>)}</section>)}
             {cursosFiltrados.length === 0 && <p className="ramo-no-results">No encontramos ramos con ese nombre o código.</p>}
           </div>
           <div className="ramo-combobox-foot">{cursosFiltrados.length} ramos en esta oferta</div>

@@ -1,0 +1,11 @@
+{
+  "PC": ["#203F50", "Plan Común"],
+  "SD": ["#788692", "Sistemas y Desarrollo"],
+  "TIN": ["#75A99A", "Transversal e Inglés"],
+  "FI": ["#E87961", "Formación en Informática"],
+  "TIC": ["#172B3A", "Tecnologías de Información y Comunicación"],
+  "AN": ["#B88958", "Administración y Negocios"],
+  "ELEC": ["#9A7DAB", "Electivos y Prácticas"],
+  "PRA": ["#9A7DAB", "Prácticas profesionales"],
+  "TIT": ["#9A7DAB", "Titulación"]
+}
