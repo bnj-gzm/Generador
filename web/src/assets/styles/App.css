@@ -1,0 +1,22 @@
+@keyframes soft-enter {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.app-page {
+  min-height: 100vh;
+  animation: soft-enter 220ms ease-out both;
+}
+
+.loading-spinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #dce5ef;
+  border-top-color: #247a78;
+  border-radius: 50%;
+  animation: spin 700ms linear infinite;
+}

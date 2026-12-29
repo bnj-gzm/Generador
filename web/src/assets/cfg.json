@@ -1,0 +1,5939 @@
+{
+  "CFG2014": [
+    {
+      "id_ramo": "CFG2014",
+      "nombre": "PROBLEMÁTICAS CONTEMPORÁNEAS DE LA SEXUA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "D",
+          "B-LEARNING FG01",
+          "LOPEZ ANA PAOLA, MEDALLA TANIA",
+          "13:00 - 15:50"
+        ],
+        [
+          "LU",
+          "E",
+          "B-LEARNING FG01",
+          "LOPEZ ANA PAOLA, MEDALLA TANIA",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2014_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2027": [
+    {
+      "id_ramo": "CFG2027",
+      "nombre": "LA CIUDAD CÓMO ESPACIO INCLUSIVO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "F",
+          "CÁTEDRA FG01",
+          "GUTIERREZ VOLKER AMAURY, FIGUEROA DANTE OMAR",
+          "16:00 - 18:45"
+        ],
+        [
+          "LU",
+          "G",
+          "CÁTEDRA FG01",
+          "GUTIERREZ VOLKER AMAURY, FIGUEROA DANTE OMAR",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2027_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "GUTIERREZ VOLKER AMAURY",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2059": [
+    {
+      "id_ramo": "CFG2059",
+      "nombre": "POESIA INDIGENA LATINOAMERICANA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "B",
+          "CÁTEDRA FG01",
+          "HUENUN JAIME LUIS, MILLACAN AILIN MARISOL",
+          "10:00 - 11:20"
+        ],
+        [
+          "MI",
+          "B",
+          "CÁTEDRA FG01",
+          "HUENUN JAIME LUIS, MILLACAN AILIN MARISOL",
+          "10:00 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2059_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "HUENUN JAIME LUIS",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2066": [
+    {
+      "id_ramo": "CFG2066",
+      "nombre": "ORIGEN Y EVOLUCIÓN DE LA VIDA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "H",
+          "CÁTEDRA FG01",
+          "GALLARDO MAURICIO ORLANDO, PEREZ DANIELA ANDREA",
+          "18:50 - 20:10"
+        ],
+        [
+          "VI",
+          "H",
+          "CÁTEDRA FG01",
+          "GALLARDO MAURICIO ORLANDO, PEREZ DANIELA ANDREA",
+          "18:50 - 20:10"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2066_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "GALLARDO MAURICIO ORLANDO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2086": [
+    {
+      "id_ramo": "CFG2086",
+      "nombre": "LA GUERRA FRIA ORIGEN Y FORMACION DEL MU",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "E",
+          "CÁTEDRA FG01",
+          "BUGUEÑO RODRIGO ALFONSO",
+          "14:30 - 15:50"
+        ],
+        [
+          "JU",
+          "E",
+          "CÁTEDRA FG01",
+          "BUGUEÑO RODRIGO ALFONSO",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2086_FG01",
+      "vacantes_paquete": "52",
+      "profesor": "BUGUEÑO RODRIGO ALFONSO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2098": [
+    {
+      "id_ramo": "CFG2098",
+      "nombre": "REVOLUCIONES DE LA HISTORIA CONTEMPORÁNE",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "E",
+          "B-LEARNING FG01",
+          "ÁNGEL LUNA, SCHNEUER MARIA JOSE",
+          "14:30 - 17:20"
+        ],
+        [
+          "JU",
+          "F",
+          "B-LEARNING FG01",
+          "ÁNGEL LUNA, SCHNEUER MARIA JOSE",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2098_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2117": [
+    {
+      "id_ramo": "CFG2117",
+      "nombre": "HISTORIA DE LAS IDEAS POLÍTICAS EN CHILE",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "E",
+          "CÁTEDRA FG01",
+          "CASTILLO VASCO ROLANDO EDGARDO",
+          "14:30 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "CÁTEDRA FG01",
+          "CASTILLO VASCO ROLANDO EDGARDO",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2117_FG01",
+      "vacantes_paquete": "60",
+      "profesor": "CASTILLO VASCO ROLANDO EDGARDO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2135": [
+    {
+      "id_ramo": "CFG2135",
+      "nombre": "B-LEARNING EE.UU: SU VISIÓN DE LA LIBERT",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "B-LEARNING FG01",
+          "RODRIGUEZ ROSARIO CAROLINA, LARA ROMINA",
+          "13:00 - 15:50"
+        ],
+        [
+          "MA",
+          "E",
+          "B-LEARNING FG01",
+          "RODRIGUEZ ROSARIO CAROLINA, LARA ROMINA",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2135_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2149": [
+    {
+      "id_ramo": "CFG2149",
+      "nombre": "LA ERA DE LAS VANGUARDIAS HISTÓRICAS:ART",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "H",
+          "B-LEARNING FG01",
+          "FLORES CARLA, SANTIBAÑEZ MARA JIMENA",
+          "18:50 - 21:35"
+        ],
+        [
+          "LU",
+          "I",
+          "B-LEARNING FG01",
+          "FLORES CARLA, SANTIBAÑEZ MARA JIMENA",
+          "18:50 - 21:35"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2149_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2158": [
+    {
+      "id_ramo": "CFG2158",
+      "nombre": "TÓPICOS DE POLÍTICA LATINOAMERICANA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "B",
+          "CÁTEDRA FG01",
+          "JORQUERA CONSTANZA FERNANDA",
+          "10:00 - 12:50"
+        ],
+        [
+          "MI",
+          "C",
+          "CÁTEDRA FG01",
+          "JORQUERA CONSTANZA FERNANDA",
+          "10:00 - 12:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2158_FG01",
+      "vacantes_paquete": "10",
+      "profesor": "JORQUERA CONSTANZA FERNANDA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2166": [
+    {
+      "id_ramo": "CFG2166",
+      "nombre": "MÚSICA LATINOAMERICANA Y MOVIMIENTOS SOC",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "G",
+          "CÁTEDRA FG01",
+          "MARTINEZ FELIPE ANDRES",
+          "17:25 - 18:45"
+        ],
+        [
+          "MI",
+          "G",
+          "CÁTEDRA FG01",
+          "MARTINEZ FELIPE ANDRES",
+          "17:25 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2166_FG01",
+      "vacantes_paquete": "57",
+      "profesor": "MARTINEZ FELIPE ANDRES",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2177": [
+    {
+      "id_ramo": "CFG2177",
+      "nombre": "B-LEARNING IMÁGEN, FOTOGRAFÍA Y MEMORIA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "H",
+          "B-LEARNING FG01",
+          "SALGADO SAMUEL EDUARDO, CALDERON GUILLERMO DANIEL",
+          "18:50 - 21:35"
+        ],
+        [
+          "LU",
+          "I",
+          "B-LEARNING FG01",
+          "SALGADO SAMUEL EDUARDO, CALDERON GUILLERMO DANIEL",
+          "18:50 - 21:35"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2177_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2189": [
+    {
+      "id_ramo": "CFG2189",
+      "nombre": "DERECHOS DE LAS MINORÍAS E INTERCULTURAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "G",
+          "CÁTEDRA FG01",
+          "MILLACURA CLAUDIO VICENTE",
+          "17:25 - 18:45"
+        ],
+        [
+          "JU",
+          "G",
+          "CÁTEDRA FG01",
+          "MILLACURA CLAUDIO VICENTE",
+          "17:25 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2189_FG01",
+      "vacantes_paquete": "51",
+      "profesor": "MILLACURA CLAUDIO VICENTE",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2200": [
+    {
+      "id_ramo": "CFG2200",
+      "nombre": "LAS ESCUELAS DE TEORÍA ECONÓMICA EN EL S",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "CÁTEDRA FG01",
+          "ABBOTT FELIPE ALBERTO",
+          "13:00 - 14:20"
+        ],
+        [
+          "MI",
+          "D",
+          "CÁTEDRA FG01",
+          "ABBOTT FELIPE ALBERTO",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2200_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "ABBOTT FELIPE ALBERTO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2202": [
+    {
+      "id_ramo": "CFG2202",
+      "nombre": "DESIGUALDAD:DEFINICIÓN,MEDICIÓN Y CASOS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "E",
+          "CÁTEDRA FG01",
+          "PUENTES GERMAN ADOLFO",
+          "14:30 - 15:50"
+        ],
+        [
+          "JU",
+          "E",
+          "CÁTEDRA FG01",
+          "PUENTES GERMAN ADOLFO",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2202_FG01",
+      "vacantes_paquete": "45",
+      "profesor": "PUENTES GERMAN ADOLFO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2203": [
+    {
+      "id_ramo": "CFG2203",
+      "nombre": "EDUCACIÓN SUPERIOR EN CHILE: DESAFÍOS Y",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "C",
+          "CÁTEDRA FG01",
+          "MONTT PEDRO NOLASCO",
+          "11:30 - 12:50"
+        ],
+        [
+          "JU",
+          "C",
+          "CÁTEDRA FG01",
+          "MONTT PEDRO NOLASCO",
+          "11:30 - 12:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2203_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "MONTT PEDRO NOLASCO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2208": [
+    {
+      "id_ramo": "CFG2208",
+      "nombre": "EL DOCUMENTAL EN AMÉRICA LATINA: UN RELA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "F",
+          "CÁTEDRA FG01",
+          "ROBLES GILBERTO ALFREDO, HERNANDEZ ROMINA",
+          "16:00 - 18:45"
+        ],
+        [
+          "MA",
+          "G",
+          "CÁTEDRA FG01",
+          "ROBLES GILBERTO ALFREDO, HERNANDEZ ROMINA",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2208_FG01",
+      "vacantes_paquete": "50",
+      "profesor": "ROBLES GILBERTO ALFREDO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2209": [
+    {
+      "id_ramo": "CFG2209",
+      "nombre": "CONSTRUCCIÓN SOCIAL DE LA ENFERMEDAD:CI",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "D",
+          "B-LEARNING FG01",
+          "ORELLANA MYRIAM ALEJANDRA, BARRERO LINA MARIA",
+          "13:00 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "B-LEARNING FG01",
+          "ORELLANA MYRIAM ALEJANDRA, BARRERO LINA MARIA",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2209_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2222": [
+    {
+      "id_ramo": "CFG2222",
+      "nombre": "CIUDADES SUSTENTABLES:DESAFÍOS EN AMCA.",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "F",
+          "CÁTEDRA 01 (AMERICAN UNIVERSITY)",
+          "ARRIAGADA AGUSTIN TOMAS, SCHMIDT FRANCISCO JAVIER",
+          "16:00 - 18:45"
+        ],
+        [
+          "MI",
+          "G",
+          "CÁTEDRA 01 (AMERICAN UNIVERSITY)",
+          "ARRIAGADA AGUSTIN TOMAS, SCHMIDT FRANCISCO JAVIER",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2222_FG01",
+      "vacantes_paquete": "10",
+      "profesor": "ARRIAGADA AGUSTIN TOMAS",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "CFG2222",
+      "nombre": "CIUDADES SUSTENTABLES:DESAFÍOS EN AMCA.",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MI",
+          "D",
+          "CÁTEDRA FG02",
+          "ARRIAGADA AGUSTIN TOMAS, SCHMIDT FRANCISCO JAVIER",
+          "13:00 - 15:50"
+        ],
+        [
+          "MI",
+          "E",
+          "CÁTEDRA FG02",
+          "ARRIAGADA AGUSTIN TOMAS, SCHMIDT FRANCISCO JAVIER",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2222_FG02",
+      "vacantes_paquete": "52",
+      "profesor": "ARRIAGADA AGUSTIN TOMAS",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2224": [
+    {
+      "id_ramo": "CFG2224",
+      "nombre": "POBLACIÓN,DESARROLLO Y POLÍTICAS PÚBL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "D",
+          "B-LEARNING FG01",
+          "AGAR LORENZO RENE, SINGH DOMINIQUE",
+          "13:00 - 15:50"
+        ],
+        [
+          "LU",
+          "E",
+          "B-LEARNING FG01",
+          "AGAR LORENZO RENE, SINGH DOMINIQUE",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2224_FG01",
+      "vacantes_paquete": "57",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2239": [
+    {
+      "id_ramo": "CFG2239",
+      "nombre": "POESÍA LATINOAMERICANA CONTEMPORÁNEA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "D",
+          "CÁTEDRA B-LEARNING 01",
+          "HERNÁNDEZ HÉCTOR, MEDINA DANIEL FRANCISCO",
+          "13:00 - 15:50"
+        ],
+        [
+          "LU",
+          "E",
+          "CÁTEDRA B-LEARNING 01",
+          "HERNÁNDEZ HÉCTOR, MEDINA DANIEL FRANCISCO",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2239_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "HERNÁNDEZ HÉCTOR",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2240": [
+    {
+      "id_ramo": "CFG2240",
+      "nombre": "MICROORGANISMOS: ORÍGENES Y PANDEMIAS AC",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "G",
+          "CÁTEDRA FG01",
+          "PEREZ DANIELA ANDREA, NAVARRO MYRIAM ANDREA",
+          "17:25 - 18:45"
+        ],
+        [
+          "VI",
+          "G",
+          "CÁTEDRA FG01",
+          "PEREZ DANIELA ANDREA, NAVARRO MYRIAM ANDREA",
+          "17:25 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2240_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "PEREZ DANIELA ANDREA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2244": [
+    {
+      "id_ramo": "CFG2244",
+      "nombre": "CIUDADANÍA , POBREZA E INNOVACIÓN SOCIAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "F",
+          "B-LEARNING FG01",
+          "GUERRA OSCAR   PATRICIO",
+          "16:00 - 18:45"
+        ],
+        [
+          "LU",
+          "G",
+          "B-LEARNING FG01",
+          "GUERRA OSCAR   PATRICIO",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2244_FG01",
+      "vacantes_paquete": "58",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2253": [
+    {
+      "id_ramo": "CFG2253",
+      "nombre": "CREYENTES, AGNÓSTICOS Y ATEOS EN LA ERA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "C",
+          "CÁTEDRA FG01",
+          "PÉREZ CONSTANZA SUSANA, OTERO EDISON HERMES",
+          "11:30 - 12:50"
+        ],
+        [
+          "MI",
+          "C",
+          "CÁTEDRA FG01",
+          "PÉREZ CONSTANZA SUSANA, OTERO EDISON HERMES",
+          "11:30 - 12:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2253_FG01",
+      "vacantes_paquete": "59",
+      "profesor": "PÉREZ CONSTANZA SUSANA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2273": [
+    {
+      "id_ramo": "CFG2273",
+      "nombre": "ASTRONOMÍA MODERNA, UNA PERSPECTIVA CÓSM",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "D",
+          "B-LEARNING 01",
+          "ARAVENA MANUEL ALEJANDRO",
+          "13:00 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "B-LEARNING 01",
+          "ARAVENA MANUEL ALEJANDRO",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2273_CB01",
+      "vacantes_paquete": "60",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "CFG2273",
+      "nombre": "ASTRONOMÍA MODERNA, UNA PERSPECTIVA CÓSM",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "CÁTEDRA FG02 (PRESENCIAL)",
+          "MAZZUCCHELLI CHIARA, KOLUPURI SAIMURALI",
+          "13:00 - 14:20"
+        ],
+        [
+          "JU",
+          "D",
+          "CÁTEDRA FG02 (PRESENCIAL)",
+          "MAZZUCCHELLI CHIARA, KOLUPURI SAIMURALI",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2273_FG02",
+      "vacantes_paquete": "56",
+      "profesor": "MAZZUCCHELLI CHIARA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2278": [
+    {
+      "id_ramo": "CFG2278",
+      "nombre": "MOVIMIENTOS SOCIALES EN LA HISTORIA RECI",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "D",
+          "CÁTEDRA FG01AMERICAN UNIVERSITY",
+          "GODOY EDUARDO ANDRES",
+          "13:00 - 14:20"
+        ],
+        [
+          "MI",
+          "D",
+          "CÁTEDRA FG01AMERICAN UNIVERSITY",
+          "GODOY EDUARDO ANDRES",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2278_FG01",
+      "vacantes_paquete": "10",
+      "profesor": "GODOY EDUARDO ANDRES",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5005": [
+    {
+      "id_ramo": "CFG5005",
+      "nombre": "SALUD PÚBLICA Y POLÍTICAS PÚBLICAS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "A",
+          "B-LEARNING FG01",
+          "MARTINEZ PAULINA ALEJANDRA",
+          "08:30 - 09:50"
+        ],
+        [
+          "JU",
+          "A",
+          "B-LEARNING FG01",
+          "MARTINEZ PAULINA ALEJANDRA",
+          "08:30 - 09:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5005_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5006": [
+    {
+      "id_ramo": "CFG5006",
+      "nombre": "B-LEARNING HIS. DEL DOCUMENTAL CONTEM.",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "H",
+          "B-LEARNING FG01",
+          "LIENDO DANIELA ANDREA",
+          "18:50 - 21:35"
+        ],
+        [
+          "MI",
+          "I",
+          "B-LEARNING FG01",
+          "LIENDO DANIELA ANDREA",
+          "18:50 - 21:35"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5006_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2294": [
+    {
+      "id_ramo": "CFG2294",
+      "nombre": "B-LEARNIN CAMBIO CLI. Y ECO. POL. GLOBAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "G",
+          "B-LEARNING FG01",
+          "AEDO MARIA PAZ, RAMÍREZ CARLOS ALBERTO",
+          "17:25 - 20:10"
+        ],
+        [
+          "VI",
+          "H",
+          "B-LEARNING FG01",
+          "AEDO MARIA PAZ, RAMÍREZ CARLOS ALBERTO",
+          "17:25 - 20:10"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2294_CB01",
+      "vacantes_paquete": "61",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2296": [
+    {
+      "id_ramo": "CFG2296",
+      "nombre": "B-LEARNING GLOB., INFO. Y SOC. ACTUAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "SA",
+          "B",
+          "B-LEARNING FG01",
+          "ROMERO ELENA PILAR, HERNÁNDEZ CRISTÓBAL IGNACIO",
+          "10:00 - 12:50"
+        ],
+        [
+          "SA",
+          "C",
+          "B-LEARNING FG01",
+          "ROMERO ELENA PILAR, HERNÁNDEZ CRISTÓBAL IGNACIO",
+          "10:00 - 12:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2296_CB01",
+      "vacantes_paquete": "56",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2298": [
+    {
+      "id_ramo": "CFG2298",
+      "nombre": "EL SISTEMA SOLAR PRESENCIAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "F",
+          "CÁTEDRA FG01",
+          "ASSEF ROBERTO JOSE JAVIER",
+          "16:00 - 17:20"
+        ],
+        [
+          "VI",
+          "F",
+          "CÁTEDRA FG01",
+          "ASSEF ROBERTO JOSE JAVIER",
+          "16:00 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2298_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "ASSEF ROBERTO JOSE JAVIER",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2312": [
+    {
+      "id_ramo": "CFG2312",
+      "nombre": "RAZONAMIENTO Y PENSAMIENTO CRÍTICO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "CÁTEDRA FG01",
+          "REYES MIGUEL MARCELO",
+          "13:00 - 15:50"
+        ],
+        [
+          "MA",
+          "E",
+          "CÁTEDRA FG01",
+          "REYES MIGUEL MARCELO",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2312_FG01",
+      "vacantes_paquete": "45",
+      "profesor": "REYES MIGUEL MARCELO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2318": [
+    {
+      "id_ramo": "CFG2318",
+      "nombre": "RELACIONES DE GÉNERO Y VIOLENCIA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "E",
+          "CÁTEDRA FG01",
+          "PEÑA PATRICIA EUGENIA",
+          "14:30 - 15:50"
+        ],
+        [
+          "MI",
+          "E",
+          "CÁTEDRA FG01",
+          "PEÑA PATRICIA EUGENIA",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2318_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "PEÑA PATRICIA EUGENIA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2327": [
+    {
+      "id_ramo": "CFG2327",
+      "nombre": "EL INMIGRANTE SUEÑO Y CONFLICTOS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "CÁTEDRA FG01",
+          "VIAL XIMENA, ACEVEDO CONSTANZA FABIOLA",
+          "13:00 - 14:20"
+        ],
+        [
+          "JU",
+          "D",
+          "CÁTEDRA FG01",
+          "VIAL XIMENA, ACEVEDO CONSTANZA FABIOLA",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2327_FG01",
+      "vacantes_paquete": "59",
+      "profesor": "VIAL XIMENA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2323": [
+    {
+      "id_ramo": "CFG2323",
+      "nombre": "B-LEARNING BIOÉTICA Y SOCIEDAD ACTUAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "G",
+          "B-LEARNING 01",
+          "CORREA ANDRES ALEJANDRO",
+          "17:25 - 20:10"
+        ],
+        [
+          "VI",
+          "H",
+          "B-LEARNING 01",
+          "CORREA ANDRES ALEJANDRO",
+          "17:25 - 20:10"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2323_CB01",
+      "vacantes_paquete": "57",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "CFG2323",
+      "nombre": "B-LEARNING BIOÉTICA Y SOCIEDAD ACTUAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MI",
+          "D",
+          "B-LEARNING FG02",
+          "CORREA ANDRES ALEJANDRO",
+          "13:00 - 15:50"
+        ],
+        [
+          "MI",
+          "E",
+          "B-LEARNING FG02",
+          "CORREA ANDRES ALEJANDRO",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2323_CB02",
+      "vacantes_paquete": "56",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2322": [
+    {
+      "id_ramo": "CFG2322",
+      "nombre": "B-LEARNING MEDIOAMBIENTE Y CIUDADANÍA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "G",
+          "B-LEARNING FG01",
+          "MEIER&#160; STEFAN&#160;ALEXANDER, VALDERRAMA LORENA BEATRIZ",
+          "17:25 - 20:10"
+        ],
+        [
+          "VI",
+          "H",
+          "B-LEARNING FG01",
+          "MEIER&#160; STEFAN&#160;ALEXANDER, VALDERRAMA LORENA BEATRIZ",
+          "17:25 - 20:10"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2322_CB01",
+      "vacantes_paquete": "56",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2324": [
+    {
+      "id_ramo": "CFG2324",
+      "nombre": "B-LEARNING CINE LATINOAMERICANO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "E",
+          "B-LEARNING FG01",
+          "LIEMPI MARCELA ANTONIETA, VERGARA XIMENA ANDREA",
+          "14:30 - 17:20"
+        ],
+        [
+          "LU",
+          "F",
+          "B-LEARNING FG01",
+          "LIEMPI MARCELA ANTONIETA, VERGARA XIMENA ANDREA",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2324_CB01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2331": [
+    {
+      "id_ramo": "CFG2331",
+      "nombre": "LAS SUSTANCIAS PSICOACTIVAS (DROGAS)",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "CÁTEDRA FG01",
+          "PEÑA PATRICIA EUGENIA",
+          "13:00 - 14:20"
+        ],
+        [
+          "JU",
+          "D",
+          "CÁTEDRA FG01",
+          "PEÑA PATRICIA EUGENIA",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2331_FG01",
+      "vacantes_paquete": "45",
+      "profesor": "PEÑA PATRICIA EUGENIA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2335": [
+    {
+      "id_ramo": "CFG2335",
+      "nombre": "PSICOANÁLISIS Y CRIMINOLOGÍA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "G",
+          "B-LEARNING FG01",
+          "ALVEAR KATHERINE",
+          "17:25 - 18:45"
+        ],
+        [
+          "JU",
+          "G",
+          "B-LEARNING FG01",
+          "ALVEAR KATHERINE",
+          "17:25 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2335_CB01",
+      "vacantes_paquete": "56",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2339": [
+    {
+      "id_ramo": "CFG2339",
+      "nombre": "ESCRITURA ACADÉMICA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "D",
+          "B-LEARNING FG01",
+          "ASTORGA GONZALO ANDRÉS, PUGA JUANA",
+          "13:00 - 15:50"
+        ],
+        [
+          "MI",
+          "E",
+          "B-LEARNING FG01",
+          "ASTORGA GONZALO ANDRÉS, PUGA JUANA",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2339_CB01",
+      "vacantes_paquete": "57",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2341": [
+    {
+      "id_ramo": "CFG2341",
+      "nombre": "PSICOLOGÍA, CINE Y NEUROCIENCIA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "E",
+          "CÁTEDRA FG01",
+          "GARCÍA ROBERTO ENRIQUE, LAVIN CLAUDIO SEBASTIAN",
+          "14:30 - 17:20"
+        ],
+        [
+          "MA",
+          "F",
+          "CÁTEDRA FG01",
+          "GARCÍA ROBERTO ENRIQUE, LAVIN CLAUDIO SEBASTIAN",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2341_FG01",
+      "vacantes_paquete": "51",
+      "profesor": "GARCÍA ROBERTO ENRIQUE",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2343": [
+    {
+      "id_ramo": "CFG2343",
+      "nombre": "FOTOGRAFÍA Y MEMORIA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "E",
+          "B-LEARNING FG01",
+          "CIFUENTES MARIA ANGELA",
+          "14:30 - 17:20"
+        ],
+        [
+          "MI",
+          "F",
+          "B-LEARNING FG01",
+          "CIFUENTES MARIA ANGELA",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2343_CB01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "SOC8315": [
+    {
+      "id_ramo": "SOC8315",
+      "nombre": "DISEÑO DE PROYECTOS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "F",
+          "CÁTEDRA 01",
+          "DÍAZ NICOLÁS IGNACIO",
+          "16:00 - 18:45"
+        ],
+        [
+          "MI",
+          "G",
+          "CÁTEDRA 01",
+          "DÍAZ NICOLÁS IGNACIO",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "SOC8315_VC1",
+      "vacantes_paquete": "30",
+      "profesor": "DÍAZ NICOLÁS IGNACIO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CAV1024": [
+    {
+      "id_ramo": "CAV1024",
+      "nombre": "CONTROL DE GESTIÓN",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "H",
+          "CÁTEDRA 01",
+          "SILVA JUAN PABLO",
+          "18:50 - 20:10"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "CAV1024_VC1",
+      "vacantes_paquete": "25",
+      "profesor": "SILVA JUAN PABLO",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "CAV1024",
+      "nombre": "CONTROL DE GESTIÓN",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "H",
+          "CÁTEDRA 01",
+          "SILVA JUAN PABLO",
+          "18:50 - 20:10"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CAV1024_FG",
+      "vacantes_paquete": "6",
+      "profesor": "SILVA JUAN PABLO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2352": [
+    {
+      "id_ramo": "CFG2352",
+      "nombre": "MUJER Y PENSAMIENTO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "D",
+          "CÁTEDRA FG01",
+          "SANHUEZA MARIA SOLEDAD",
+          "13:00 - 14:20"
+        ],
+        [
+          "MI",
+          "D",
+          "CÁTEDRA FG01",
+          "SANHUEZA MARIA SOLEDAD",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2352_FG01",
+      "vacantes_paquete": "54",
+      "profesor": "SANHUEZA MARIA SOLEDAD",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2355": [
+    {
+      "id_ramo": "CFG2355",
+      "nombre": "B-LEARNING ARTE Y MEMORIA EN AMÉRICA LAT",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "F",
+          "B-LEARNING FG01",
+          "LOPEZ ANA PAOLA, GALLARDO MILENA SUSANA",
+          "16:00 - 18:45"
+        ],
+        [
+          "LU",
+          "G",
+          "B-LEARNING FG01",
+          "LOPEZ ANA PAOLA, GALLARDO MILENA SUSANA",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2355_CB01",
+      "vacantes_paquete": "58",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2353": [
+    {
+      "id_ramo": "CFG2353",
+      "nombre": "B-LEARNING MIGRACIONES Y DIVERSIDAD CULT",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "D",
+          "B-LEARNING FG01",
+          "SÁEZ DANIELA BELÉN, AGAR LORENZO RENE",
+          "13:00 - 15:50"
+        ],
+        [
+          "MI",
+          "E",
+          "B-LEARNING FG01",
+          "SÁEZ DANIELA BELÉN, AGAR LORENZO RENE",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2353_CB01",
+      "vacantes_paquete": "61",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2358": [
+    {
+      "id_ramo": "CFG2358",
+      "nombre": "ESCRITORAS NORTEAMERICANAS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "E",
+          "B-LEARNING FG01",
+          "GALINDO JAVIER, ABALO BERNARDITA MARIA MILAGROS",
+          "14:30 - 17:20"
+        ],
+        [
+          "MA",
+          "F",
+          "B-LEARNING FG01",
+          "GALINDO JAVIER, ABALO BERNARDITA MARIA MILAGROS",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2358_CB01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2365": [
+    {
+      "id_ramo": "CFG2365",
+      "nombre": "PROBLEMAS ÉTICOS-JURÍDICOS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "E",
+          "CÁTEDRA FG01",
+          "TAPIA PATRICIO LORENZO",
+          "14:30 - 15:50"
+        ],
+        [
+          "MI",
+          "E",
+          "CÁTEDRA FG01",
+          "TAPIA PATRICIO LORENZO",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2365_FG01",
+      "vacantes_paquete": "58",
+      "profesor": "TAPIA PATRICIO LORENZO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2387": [
+    {
+      "id_ramo": "CFG2387",
+      "nombre": "ASTRONOMIA GENERAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "B-LEARNING FG01",
+          "ZURLO ALICE",
+          "13:00 - 15:50"
+        ],
+        [
+          "MA",
+          "E",
+          "B-LEARNING FG01",
+          "ZURLO ALICE",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2387_CB01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2390": [
+    {
+      "id_ramo": "CFG2390",
+      "nombre": "NEUROCIENCIA Y LA ERA DIGITAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "E",
+          "CÁTEDRA FG01",
+          "MALDONADO PIEDAD ANDREA",
+          "14:30 - 17:20"
+        ],
+        [
+          "MI",
+          "F",
+          "CÁTEDRA FG01",
+          "MALDONADO PIEDAD ANDREA",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2390_FG01",
+      "vacantes_paquete": "47",
+      "profesor": "MALDONADO PIEDAD ANDREA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG2397": [
+    {
+      "id_ramo": "CFG2397",
+      "nombre": "MEMORIA EN AMÉRICA LATINA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "E",
+          "CÁTEDRA FG01",
+          "GALLARDO MILENA SUSANA",
+          "14:30 - 15:50"
+        ],
+        [
+          "JU",
+          "E",
+          "CÁTEDRA FG01",
+          "GALLARDO MILENA SUSANA",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG2397_FG01",
+      "vacantes_paquete": "52",
+      "profesor": "GALLARDO MILENA SUSANA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "OBS03112": [
+    {
+      "id_ramo": "OBS03112",
+      "nombre": "CUIDADOS EN SALUD MENTAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "A",
+          "CÁTEDRA",
+          "LOPEZ JENNY MIGUELINA, FERRANDO MAGALY LORENA",
+          "08:30 - 11:20"
+        ],
+        [
+          "JU",
+          "B",
+          "CÁTEDRA",
+          "LOPEZ JENNY MIGUELINA, FERRANDO MAGALY LORENA",
+          "08:30 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "OBS03112_VC1",
+      "vacantes_paquete": "70",
+      "profesor": "LOPEZ JENNY MIGUELINA",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "OBS03112",
+      "nombre": "CUIDADOS EN SALUD MENTAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "A",
+          "CÁTEDRA",
+          "LOPEZ JENNY MIGUELINA, FERRANDO MAGALY LORENA",
+          "08:30 - 11:20"
+        ],
+        [
+          "JU",
+          "B",
+          "CÁTEDRA",
+          "LOPEZ JENNY MIGUELINA, FERRANDO MAGALY LORENA",
+          "08:30 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "OBS03112_FG1",
+      "vacantes_paquete": "3",
+      "profesor": "LOPEZ JENNY MIGUELINA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "OBS03114": [
+    {
+      "id_ramo": "OBS03114",
+      "nombre": "SALUD CON PERSPECTIVA DE GÉNERO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "A",
+          "CÁTEDRA",
+          "BAEZA CECILIA ELENA, GUTIERREZ BARBARA FRANCISCA",
+          "08:30 - 11:20"
+        ],
+        [
+          "VI",
+          "B",
+          "CÁTEDRA",
+          "BAEZA CECILIA ELENA, GUTIERREZ BARBARA FRANCISCA",
+          "08:30 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "OBS03114_VC1",
+      "vacantes_paquete": "70",
+      "profesor": "BAEZA CECILIA ELENA",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "OBS03114",
+      "nombre": "SALUD CON PERSPECTIVA DE GÉNERO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "A",
+          "CÁTEDRA",
+          "BAEZA CECILIA ELENA, GUTIERREZ BARBARA FRANCISCA",
+          "08:30 - 11:20"
+        ],
+        [
+          "VI",
+          "B",
+          "CÁTEDRA",
+          "BAEZA CECILIA ELENA, GUTIERREZ BARBARA FRANCISCA",
+          "08:30 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "OBS03114_FG",
+      "vacantes_paquete": "3",
+      "profesor": "BAEZA CECILIA ELENA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "BAC08116": [
+    {
+      "id_ramo": "BAC08116",
+      "nombre": "TALLER DE RAZONAMIENTO JURÍDICO",
+      "creditos_asignatura": "10",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "A",
+          "CÁTEDRA 01",
+          "VILLEGAS DIEGO ANTONIO",
+          "08:30 - 09:50"
+        ],
+        [
+          "MA",
+          "C",
+          "CÁTEDRA 01",
+          "VILLEGAS DIEGO ANTONIO",
+          "11:30 - 12:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Bachillerato",
+      "paquete": "BAC08116_BA1",
+      "vacantes_paquete": "25",
+      "profesor": "VILLEGAS DIEGO ANTONIO",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "BAC08116",
+      "nombre": "TALLER DE RAZONAMIENTO JURÍDICO",
+      "creditos_asignatura": "10",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "LU",
+          "B",
+          "CÁTEDRA 02",
+          "GUTIERREZ CAROLINA DE LOS ANGELES",
+          "10:00 - 11:20"
+        ],
+        [
+          "MI",
+          "B",
+          "CÁTEDRA 02",
+          "GUTIERREZ CAROLINA DE LOS ANGELES",
+          "10:00 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Bachillerato",
+      "paquete": "BAC08116_BA2",
+      "vacantes_paquete": "25",
+      "profesor": "GUTIERREZ CAROLINA DE LOS ANGELES",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "BAC08116",
+      "nombre": "TALLER DE RAZONAMIENTO JURÍDICO",
+      "creditos_asignatura": "10",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 3",
+      "horarios": [
+        [
+          "JU",
+          "D",
+          "CÁTEDRA 03",
+          "VILLEGAS DIEGO ANTONIO",
+          "13:00 - 14:20"
+        ],
+        [
+          "MA",
+          "A",
+          "CÁTEDRA 03",
+          "VILLEGAS DIEGO ANTONIO",
+          "08:30 - 09:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Bachillerato",
+      "paquete": "BAC08116_BA3",
+      "vacantes_paquete": "25",
+      "profesor": "VILLEGAS DIEGO ANTONIO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "ADP01115": [
+    {
+      "id_ramo": "ADP01115",
+      "nombre": "INTRODUCCIÓN AL DERECHO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "E",
+          "VACANTE CARRERA 01",
+          "",
+          "14:30 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "VACANTE CARRERA 01",
+          "",
+          "14:30 - 15:50"
+        ],
+        [
+          "JU",
+          "D",
+          "AYUDANTÍA OBLIGATORIA 01",
+          "",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ADP01115_CA1",
+      "vacantes_paquete": "50",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ADP01115",
+      "nombre": "INTRODUCCIÓN AL DERECHO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "E",
+          "VACANTE CARRERA 01",
+          "",
+          "14:30 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "VACANTE CARRERA 01",
+          "",
+          "14:30 - 15:50"
+        ],
+        [
+          "JU",
+          "D",
+          "AYUDANTÍA OBLIGATORIA 01",
+          "",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "ADP01115_FG1",
+      "vacantes_paquete": "4",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ADP01115",
+      "nombre": "INTRODUCCIÓN AL DERECHO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MI",
+          "C",
+          "VACANTE CARRERA 02",
+          "TORRES MAURICIO",
+          "11:30 - 12:50"
+        ],
+        [
+          "VI",
+          "C",
+          "VACANTE CARRERA 02",
+          "TORRES MAURICIO",
+          "11:30 - 12:50"
+        ],
+        [
+          "MA",
+          "E",
+          "AYUDANTÍA OBLIGATORIA 02",
+          "",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ADP01115_CA2",
+      "vacantes_paquete": "50",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ADP01115",
+      "nombre": "INTRODUCCIÓN AL DERECHO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MI",
+          "C",
+          "VACANTE CARRERA 02",
+          "TORRES MAURICIO",
+          "11:30 - 12:50"
+        ],
+        [
+          "VI",
+          "C",
+          "VACANTE CARRERA 02",
+          "TORRES MAURICIO",
+          "11:30 - 12:50"
+        ],
+        [
+          "MA",
+          "E",
+          "AYUDANTÍA OBLIGATORIA 02",
+          "",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "ADP01115_FG2",
+      "vacantes_paquete": "4",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "ADP01212": [
+    {
+      "id_ramo": "ADP01212",
+      "nombre": "MACROECONOMÍA",
+      "creditos_asignatura": "6",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "D",
+          "AYUDANTÍA OBLIGATORIA 01",
+          "",
+          "13:00 - 14:20"
+        ],
+        [
+          "LU",
+          "E",
+          "VACANTE CARRERA 01",
+          "FUENTES ADOLFO IGNACIO",
+          "14:30 - 15:50"
+        ],
+        [
+          "MI",
+          "E",
+          "VACANTE CARRERA 01",
+          "FUENTES ADOLFO IGNACIO",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ADP01212_CA1",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ADP01212",
+      "nombre": "MACROECONOMÍA",
+      "creditos_asignatura": "6",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "E",
+          "VACANTE CARRERA 01",
+          "FUENTES ADOLFO IGNACIO",
+          "14:30 - 15:50"
+        ],
+        [
+          "MI",
+          "E",
+          "VACANTE CARRERA 01",
+          "FUENTES ADOLFO IGNACIO",
+          "14:30 - 15:50"
+        ],
+        [
+          "JU",
+          "D",
+          "AYUDANTÍA OBLIGATORIA 01",
+          "",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "ADP01212_FG1",
+      "vacantes_paquete": "4",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ADP01212",
+      "nombre": "MACROECONOMÍA",
+      "creditos_asignatura": "6",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MA",
+          "E",
+          "VACANTE CARRERA 02",
+          "",
+          "14:30 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "VACANTE CARRERA 02",
+          "",
+          "14:30 - 15:50"
+        ],
+        [
+          "JU",
+          "B",
+          "AYUDANTÍA OBLIGATORIA 02",
+          "",
+          "10:00 - 11:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ADP01212_CA2",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "ADP01214": [
+    {
+      "id_ramo": "ADP01214",
+      "nombre": "PROCESO POLÍTICO Y LEGISLATIVO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "B",
+          "VACANTE CARRERA 01",
+          "MENA RICARDO ALONSO",
+          "10:00 - 11:20"
+        ],
+        [
+          "VI",
+          "B",
+          "VACANTE CARRERA 01",
+          "MENA RICARDO ALONSO",
+          "10:00 - 11:20"
+        ],
+        [
+          "MA",
+          "E",
+          "AYUDANTÍA OBLIGATORIA 01",
+          "",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ADP01214_CA1",
+      "vacantes_paquete": "50",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ADP01214",
+      "nombre": "PROCESO POLÍTICO Y LEGISLATIVO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "B",
+          "VACANTE CARRERA 01",
+          "MENA RICARDO ALONSO",
+          "10:00 - 11:20"
+        ],
+        [
+          "VI",
+          "B",
+          "VACANTE CARRERA 01",
+          "MENA RICARDO ALONSO",
+          "10:00 - 11:20"
+        ],
+        [
+          "MA",
+          "E",
+          "AYUDANTÍA OBLIGATORIA 01",
+          "",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "ADP01214_FG1",
+      "vacantes_paquete": "4",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ADP01214",
+      "nombre": "PROCESO POLÍTICO Y LEGISLATIVO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MA",
+          "C",
+          "VACANTE CARRERA 02",
+          "ACEVEDO GERMÁN JOSÉ",
+          "11:30 - 12:50"
+        ],
+        [
+          "JU",
+          "C",
+          "VACANTE CARRERA 02",
+          "ACEVEDO GERMÁN JOSÉ",
+          "11:30 - 12:50"
+        ],
+        [
+          "MI",
+          "E",
+          "AYUDANTÍA OBLIGATORIA 02",
+          "",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ADP01214_CA2",
+      "vacantes_paquete": "50",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ADP01214",
+      "nombre": "PROCESO POLÍTICO Y LEGISLATIVO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MA",
+          "C",
+          "VACANTE CARRERA 02",
+          "ACEVEDO GERMÁN JOSÉ",
+          "11:30 - 12:50"
+        ],
+        [
+          "JU",
+          "C",
+          "VACANTE CARRERA 02",
+          "ACEVEDO GERMÁN JOSÉ",
+          "11:30 - 12:50"
+        ],
+        [
+          "MI",
+          "E",
+          "AYUDANTÍA OBLIGATORIA 02",
+          "",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "ADP01214_FG2",
+      "vacantes_paquete": "4",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "DER06214": [
+    {
+      "id_ramo": "DER06214",
+      "nombre": "ECONOMÍA Y DERECHO (FI)",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "A",
+          "CÁTEDRA 01",
+          "MERY RAFAEL",
+          "08:30 - 09:50"
+        ],
+        [
+          "VI",
+          "A",
+          "CÁTEDRA 01",
+          "MERY RAFAEL",
+          "08:30 - 09:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "DER06214_FG1",
+      "vacantes_paquete": "3",
+      "profesor": "MERY RAFAEL",
+      "profesor_lab": "",
+      "ayudante": "SANDOVAL DANAE",
+      "actividades_sin_horario": [
+        {
+          "descripcion": "AYUDANTÍA OPCIONAL 01",
+          "profesor": "SANDOVAL DANAE"
+        }
+      ]
+    },
+    {
+      "id_ramo": "DER06214",
+      "nombre": "ECONOMÍA Y DERECHO (FI)",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "A",
+          "CÁTEDRA 01",
+          "MERY RAFAEL",
+          "08:30 - 09:50"
+        ],
+        [
+          "VI",
+          "A",
+          "CÁTEDRA 01",
+          "MERY RAFAEL",
+          "08:30 - 09:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "DER06214_VC1",
+      "vacantes_paquete": "50",
+      "profesor": "MERY RAFAEL",
+      "profesor_lab": "",
+      "ayudante": "SANDOVAL DANAE",
+      "actividades_sin_horario": [
+        {
+          "descripcion": "AYUDANTÍA OPCIONAL 01",
+          "profesor": "SANDOVAL DANAE"
+        }
+      ]
+    },
+    {
+      "id_ramo": "DER06214",
+      "nombre": "ECONOMÍA Y DERECHO (FI)",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MI",
+          "A",
+          "CÁTEDRA 02",
+          "GÁRATE ÓSCAR ARIEL",
+          "08:30 - 09:50"
+        ],
+        [
+          "VI",
+          "A",
+          "CÁTEDRA 02",
+          "GÁRATE ÓSCAR ARIEL",
+          "08:30 - 09:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "DER06214_FG2",
+      "vacantes_paquete": "2",
+      "profesor": "GÁRATE ÓSCAR ARIEL",
+      "profesor_lab": "",
+      "ayudante": "DUGUET RICARDO",
+      "actividades_sin_horario": [
+        {
+          "descripcion": "AYUDANTÍA OPCIONAL 02",
+          "profesor": "DUGUET RICARDO"
+        }
+      ]
+    },
+    {
+      "id_ramo": "DER06214",
+      "nombre": "ECONOMÍA Y DERECHO (FI)",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MI",
+          "A",
+          "CÁTEDRA 02",
+          "GÁRATE ÓSCAR ARIEL",
+          "08:30 - 09:50"
+        ],
+        [
+          "VI",
+          "A",
+          "CÁTEDRA 02",
+          "GÁRATE ÓSCAR ARIEL",
+          "08:30 - 09:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "DER06214_VC2",
+      "vacantes_paquete": "52",
+      "profesor": "GÁRATE ÓSCAR ARIEL",
+      "profesor_lab": "",
+      "ayudante": "DUGUET RICARDO",
+      "actividades_sin_horario": [
+        {
+          "descripcion": "AYUDANTÍA OPCIONAL 02",
+          "profesor": "DUGUET RICARDO"
+        }
+      ]
+    },
+    {
+      "id_ramo": "DER06214",
+      "nombre": "ECONOMÍA Y DERECHO (FI)",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 3",
+      "horarios": [
+        [
+          "MI",
+          "A",
+          "CÁTEDRA 03",
+          "MUFDI NADER",
+          "08:30 - 09:50"
+        ],
+        [
+          "VI",
+          "A",
+          "CÁTEDRA 03",
+          "MUFDI NADER, FUENZALIDA ARACELI",
+          "08:30 - 09:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "DER06214_VC3",
+      "vacantes_paquete": "50",
+      "profesor": "MUFDI NADER",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "DER06214",
+      "nombre": "ECONOMÍA Y DERECHO (FI)",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 4",
+      "horarios": [
+        [
+          "LU",
+          "G",
+          "CÁTEDRA 04",
+          "BRICEÑO CARLOS HIGINIO",
+          "17:25 - 18:45"
+        ],
+        [
+          "MI",
+          "G",
+          "CÁTEDRA 04",
+          "BRICEÑO CARLOS HIGINIO",
+          "17:25 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "DER06214_VC4",
+      "vacantes_paquete": "50",
+      "profesor": "BRICEÑO CARLOS HIGINIO",
+      "profesor_lab": "",
+      "ayudante": "SANDOVAL DANAE",
+      "actividades_sin_horario": [
+        {
+          "descripcion": "AYUDANTÍA OPCIONAL 04",
+          "profesor": "SANDOVAL DANAE"
+        }
+      ]
+    },
+    {
+      "id_ramo": "DER06214",
+      "nombre": "ECONOMÍA Y DERECHO (FI)",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 5",
+      "horarios": [
+        [
+          "MI",
+          "E",
+          "CÁTEDRA 05",
+          "RIQUELME CARLOS",
+          "14:30 - 15:50"
+        ],
+        [
+          "VI",
+          "F",
+          "CÁTEDRA 05",
+          "RIQUELME CARLOS",
+          "16:00 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "DER06214_VC5",
+      "vacantes_paquete": "51",
+      "profesor": "RIQUELME CARLOS",
+      "profesor_lab": "",
+      "ayudante": "DUGUET RICARDO",
+      "actividades_sin_horario": [
+        {
+          "descripcion": "AYUDANTÍA OPCIONAL 05",
+          "profesor": "DUGUET RICARDO"
+        }
+      ]
+    },
+    {
+      "id_ramo": "DER06214",
+      "nombre": "ECONOMÍA Y DERECHO (FI)",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 6",
+      "horarios": [
+        [
+          "MI",
+          "A",
+          "CÁTEDRA 06",
+          "GARETTO MAURICIO ANDRÉS",
+          "08:30 - 09:50"
+        ],
+        [
+          "VI",
+          "A",
+          "CÁTEDRA 06",
+          "GARETTO MAURICIO ANDRÉS",
+          "08:30 - 09:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "DER06214_VC6",
+      "vacantes_paquete": "50",
+      "profesor": "GARETTO MAURICIO ANDRÉS",
+      "profesor_lab": "",
+      "ayudante": "GODOY VICTORIA FABIOLA",
+      "actividades_sin_horario": [
+        {
+          "descripcion": "AYUDANTÍA OPCIONAL 06",
+          "profesor": "GODOY VICTORIA FABIOLA"
+        }
+      ]
+    }
+  ],
+  "CFG5014": [
+    {
+      "id_ramo": "CFG5014",
+      "nombre": "ENVIRONMENT AND SUSTAINABLE DEVELOPMENT",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "CÁTEDRA FG01 100% EN INGLÉS",
+          "LEYTON GUILLERMO, GONZALEZ CLAUDIA ANDREA",
+          "13:00 - 14:20"
+        ],
+        [
+          "VI",
+          "D",
+          "CÁTEDRA FG01 100% EN INGLÉS",
+          "LEYTON GUILLERMO, GONZALEZ CLAUDIA ANDREA",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5014_FG01",
+      "vacantes_paquete": "35",
+      "profesor": "LEYTON GUILLERMO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5012": [
+    {
+      "id_ramo": "CFG5012",
+      "nombre": "DOING BUSINESS IN LATIN AMERICA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "A",
+          "CÁTEDRA FG01 100% EN INGLÉS",
+          "RAMIREZ GUILLERMO, LEYTON GUILLERMO",
+          "08:30 - 11:20"
+        ],
+        [
+          "VI",
+          "B",
+          "CÁTEDRA FG01 100% EN INGLÉS",
+          "RAMIREZ GUILLERMO, LEYTON GUILLERMO",
+          "08:30 - 11:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5012_FG01",
+      "vacantes_paquete": "45",
+      "profesor": "RAMIREZ GUILLERMO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5024": [
+    {
+      "id_ramo": "CFG5024",
+      "nombre": "ESCRITURA ARTIFICIAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "D",
+          "CÁTEDRA B-LEARNING 01",
+          "ROSSI ALEJANDRO",
+          "13:00 - 15:50"
+        ],
+        [
+          "LU",
+          "E",
+          "CÁTEDRA B-LEARNING 01",
+          "ROSSI ALEJANDRO",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5024_CB01",
+      "vacantes_paquete": "55",
+      "profesor": "ROSSI ALEJANDRO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5028": [
+    {
+      "id_ramo": "CFG5028",
+      "nombre": "TERRITORIO Y CONVIVENCIA SOCIAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "E",
+          "CÁTEDRA FG01",
+          "TAGLE ISABEL MARGARITA",
+          "14:30 - 17:20"
+        ],
+        [
+          "MA",
+          "F",
+          "CÁTEDRA FG01",
+          "TAGLE ISABEL MARGARITA",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5028_FG01",
+      "vacantes_paquete": "40",
+      "profesor": "TAGLE ISABEL MARGARITA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5029": [
+    {
+      "id_ramo": "CFG5029",
+      "nombre": "EDUCACIÓN EN SALUD SEXUAL Y REPRODUCTIVA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "CÁTEDRA FG01",
+          "KAUNE HEIDY KAREN, SANHUEZA FERNANDA JAVIERA, BALBONTÍN MARIVET ROCÍO DEL CARMEN, RIVERA FRANCISCA JOSÉ, ASTUDILLO FRANCO MOISES, CARROZA AMPARO MARIA, BUSTAMANTE VALERIA CONSTANZA, ZEGERS LUIS FERNANDO",
+          "13:00 - 15:50"
+        ],
+        [
+          "MA",
+          "E",
+          "CÁTEDRA FG01",
+          "KAUNE HEIDY KAREN, SANHUEZA FERNANDA JAVIERA, BALBONTÍN MARIVET ROCÍO DEL CARMEN, RIVERA FRANCISCA JOSÉ, ASTUDILLO FRANCO MOISES, CARROZA AMPARO MARIA, BUSTAMANTE VALERIA CONSTANZA, ZEGERS LUIS FERNANDO",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5029_FG01",
+      "vacantes_paquete": "57",
+      "profesor": "KAUNE HEIDY KAREN",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5031": [
+    {
+      "id_ramo": "CFG5031",
+      "nombre": "PENSAMIENTO POLÍTICO DE PARRA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "E",
+          "CÁTEDRA FG01",
+          "MENESES JAVIER, FERNANDEZ PATRICIO HERMAN",
+          "14:30 - 17:20"
+        ],
+        [
+          "JU",
+          "F",
+          "CÁTEDRA FG01",
+          "MENESES JAVIER, FERNANDEZ PATRICIO HERMAN",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5031_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "MENESES JAVIER",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "EDE02113": [
+    {
+      "id_ramo": "EDE02113",
+      "nombre": "CONSTRUCCIÓN DE LA IDENTIDAD PROFESIONAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "C",
+          "CÁTEDRA 01",
+          "CASTRO LUIS FELIPE",
+          "11:30 - 14:20"
+        ],
+        [
+          "LU",
+          "D",
+          "CÁTEDRA 01",
+          "CASTRO LUIS FELIPE",
+          "11:30 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "EDE02113_VC1",
+      "vacantes_paquete": "37",
+      "profesor": "CASTRO LUIS FELIPE",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDE02113",
+      "nombre": "CONSTRUCCIÓN DE LA IDENTIDAD PROFESIONAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "LU",
+          "F",
+          "CÁTEDRA 02",
+          "SALAS CAMILA TATIANA",
+          "16:00 - 18:45"
+        ],
+        [
+          "LU",
+          "G",
+          "CÁTEDRA 02",
+          "SALAS CAMILA TATIANA",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "EDE02113_VC2",
+      "vacantes_paquete": "38",
+      "profesor": "SALAS CAMILA TATIANA",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDE02113",
+      "nombre": "CONSTRUCCIÓN DE LA IDENTIDAD PROFESIONAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 3",
+      "horarios": [
+        [
+          "JU",
+          "C",
+          "CÁTEDRA 03",
+          "SALAS CAMILA TATIANA",
+          "11:30 - 14:20"
+        ],
+        [
+          "JU",
+          "D",
+          "CÁTEDRA 03",
+          "SALAS CAMILA TATIANA",
+          "11:30 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "EDE02113_VC3",
+      "vacantes_paquete": "37",
+      "profesor": "SALAS CAMILA TATIANA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "EDE02115": [
+    {
+      "id_ramo": "EDE02115",
+      "nombre": "SISTEMA EDUCATIVO Y CURRICULUM ESCOLAR",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "C",
+          "CÁTEDRA 01",
+          "ALARCON MARIO ENRIQUE",
+          "11:30 - 14:20"
+        ],
+        [
+          "LU",
+          "D",
+          "CÁTEDRA 01",
+          "ALARCON MARIO ENRIQUE",
+          "11:30 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "EDE02115_VC1",
+      "vacantes_paquete": "37",
+      "profesor": "ALARCON MARIO ENRIQUE",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDE02115",
+      "nombre": "SISTEMA EDUCATIVO Y CURRICULUM ESCOLAR",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "C",
+          "CÁTEDRA 01",
+          "ALARCON MARIO ENRIQUE",
+          "11:30 - 14:20"
+        ],
+        [
+          "LU",
+          "D",
+          "CÁTEDRA 01",
+          "ALARCON MARIO ENRIQUE",
+          "11:30 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "EDE2115_FG1",
+      "vacantes_paquete": "2",
+      "profesor": "ALARCON MARIO ENRIQUE",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDE02115",
+      "nombre": "SISTEMA EDUCATIVO Y CURRICULUM ESCOLAR",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "VI",
+          "C",
+          "CÁTEDRA 02",
+          "JARA CAMILA",
+          "11:30 - 14:20"
+        ],
+        [
+          "VI",
+          "D",
+          "CÁTEDRA 02",
+          "JARA CAMILA",
+          "11:30 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "EDE02115_VC2",
+      "vacantes_paquete": "37",
+      "profesor": "JARA CAMILA",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDE02115",
+      "nombre": "SISTEMA EDUCATIVO Y CURRICULUM ESCOLAR",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "VI",
+          "C",
+          "CÁTEDRA 02",
+          "JARA CAMILA",
+          "11:30 - 14:20"
+        ],
+        [
+          "VI",
+          "D",
+          "CÁTEDRA 02",
+          "JARA CAMILA",
+          "11:30 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "EDE2115_FG2",
+      "vacantes_paquete": "2",
+      "profesor": "JARA CAMILA",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDE02115",
+      "nombre": "SISTEMA EDUCATIVO Y CURRICULUM ESCOLAR",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 3",
+      "horarios": [
+        [
+          "LU",
+          "C",
+          "CÁTEDRA 03",
+          "MUÑOZ GONZALO ANDRES",
+          "11:30 - 14:20"
+        ],
+        [
+          "LU",
+          "D",
+          "CÁTEDRA 03",
+          "MUÑOZ GONZALO ANDRES",
+          "11:30 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "EDE02115_VC3",
+      "vacantes_paquete": "37",
+      "profesor": "MUÑOZ GONZALO ANDRES",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDE02115",
+      "nombre": "SISTEMA EDUCATIVO Y CURRICULUM ESCOLAR",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 3",
+      "horarios": [
+        [
+          "LU",
+          "C",
+          "CÁTEDRA 03",
+          "MUÑOZ GONZALO ANDRES",
+          "11:30 - 14:20"
+        ],
+        [
+          "LU",
+          "D",
+          "CÁTEDRA 03",
+          "MUÑOZ GONZALO ANDRES",
+          "11:30 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "EDE2115_FG3",
+      "vacantes_paquete": "2",
+      "profesor": "MUÑOZ GONZALO ANDRES",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "ICG4111": [
+    {
+      "id_ramo": "ICG4111",
+      "nombre": "FUNDAMENTOS DE ADMINISTRACIÓN",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "D",
+          "CÁTEDRA 01",
+          "CONTRERAS PATRICIO ALFONSO",
+          "13:00 - 14:20"
+        ],
+        [
+          "MI",
+          "D",
+          "CÁTEDRA 01",
+          "CONTRERAS PATRICIO ALFONSO",
+          "13:00 - 14:20"
+        ],
+        [
+          "VI",
+          "C",
+          "AYUDANTÍA OBLIGATORIA",
+          "",
+          "11:30 - 12:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "ICG4111_FG01",
+      "vacantes_paquete": "4",
+      "profesor": "CONTRERAS PATRICIO ALFONSO",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4111",
+      "nombre": "FUNDAMENTOS DE ADMINISTRACIÓN",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "D",
+          "CÁTEDRA 01",
+          "CONTRERAS PATRICIO ALFONSO",
+          "13:00 - 14:20"
+        ],
+        [
+          "MI",
+          "D",
+          "CÁTEDRA 01",
+          "CONTRERAS PATRICIO ALFONSO",
+          "13:00 - 14:20"
+        ],
+        [
+          "VI",
+          "C",
+          "AYUDANTÍA OBLIGATORIA",
+          "",
+          "11:30 - 12:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ICG4111_VC01",
+      "vacantes_paquete": "60",
+      "profesor": "CONTRERAS PATRICIO ALFONSO",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4111",
+      "nombre": "FUNDAMENTOS DE ADMINISTRACIÓN",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "LU",
+          "C",
+          "CÁTEDRA 02",
+          "THIEME CLAUDIO",
+          "11:30 - 12:50"
+        ],
+        [
+          "MI",
+          "C",
+          "CÁTEDRA 02",
+          "THIEME CLAUDIO",
+          "11:30 - 12:50"
+        ],
+        [
+          "VI",
+          "D",
+          "AYUDANTÍA OBLIGATORIA 02",
+          "",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "ICG4111_FG02",
+      "vacantes_paquete": "4",
+      "profesor": "THIEME CLAUDIO",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4111",
+      "nombre": "FUNDAMENTOS DE ADMINISTRACIÓN",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "VI",
+          "D",
+          "AYUDANTÍA OBLIGATORIA 02",
+          "",
+          "13:00 - 14:20"
+        ],
+        [
+          "LU",
+          "C",
+          "CÁTEDRA 02",
+          "THIEME CLAUDIO",
+          "11:30 - 12:50"
+        ],
+        [
+          "MI",
+          "C",
+          "CÁTEDRA 02",
+          "THIEME CLAUDIO",
+          "11:30 - 12:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ICG4111_VC02",
+      "vacantes_paquete": "60",
+      "profesor": "THIEME CLAUDIO",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4111",
+      "nombre": "FUNDAMENTOS DE ADMINISTRACIÓN",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 3",
+      "horarios": [
+        [
+          "VI",
+          "A",
+          "AYUDANTÍA OBLIGATORIA 03",
+          "",
+          "08:30 - 09:50"
+        ],
+        [
+          "LU",
+          "E",
+          "CÁTEDRA 03",
+          "CONTRERAS PATRICIO ALFONSO",
+          "14:30 - 15:50"
+        ],
+        [
+          "JU",
+          "E",
+          "CÁTEDRA 03",
+          "CONTRERAS PATRICIO ALFONSO",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ICG4111_VC03",
+      "vacantes_paquete": "60",
+      "profesor": "CONTRERAS PATRICIO ALFONSO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "ICG4114": [
+    {
+      "id_ramo": "ICG4114",
+      "nombre": "PRINCIPIOS DE ECONOMÍA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "B",
+          "AYUDANTÍA OBLIGATORIA 01",
+          "",
+          "10:00 - 11:20"
+        ],
+        [
+          "LU",
+          "B",
+          "CÁTEDRA 01",
+          "DE ROSAS PABLO FERNANDO",
+          "10:00 - 11:20"
+        ],
+        [
+          "MI",
+          "B",
+          "CÁTEDRA 01",
+          "DE ROSAS PABLO FERNANDO",
+          "10:00 - 11:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ICG4114_VC01",
+      "vacantes_paquete": "65",
+      "profesor": "DE ROSAS PABLO FERNANDO",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4114",
+      "nombre": "PRINCIPIOS DE ECONOMÍA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "B",
+          "AYUDANTÍA OBLIGATORIA 01",
+          "",
+          "10:00 - 11:20"
+        ],
+        [
+          "LU",
+          "B",
+          "CÁTEDRA 01",
+          "DE ROSAS PABLO FERNANDO",
+          "10:00 - 11:20"
+        ],
+        [
+          "MI",
+          "B",
+          "CÁTEDRA 01",
+          "DE ROSAS PABLO FERNANDO",
+          "10:00 - 11:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "ICG4114_FG01",
+      "vacantes_paquete": "3",
+      "profesor": "DE ROSAS PABLO FERNANDO",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4114",
+      "nombre": "PRINCIPIOS DE ECONOMÍA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MI",
+          "G",
+          "CÁTEDRA 02",
+          "DE ROSAS PABLO FERNANDO",
+          "17:25 - 18:45"
+        ],
+        [
+          "VI",
+          "G",
+          "CÁTEDRA 02",
+          "DE ROSAS PABLO FERNANDO",
+          "17:25 - 18:45"
+        ],
+        [
+          "LU",
+          "B",
+          "AYUDANTÍA OBLIGATORIA 02",
+          "",
+          "10:00 - 11:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ICG4114_VC02",
+      "vacantes_paquete": "68",
+      "profesor": "DE ROSAS PABLO FERNANDO",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4114",
+      "nombre": "PRINCIPIOS DE ECONOMÍA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 3",
+      "horarios": [
+        [
+          "LU",
+          "F",
+          "AYUDANTÍA OBLIGATORIA 03",
+          "",
+          "16:00 - 17:20"
+        ],
+        [
+          "MA",
+          "E",
+          "CÁTEDRA 03",
+          "DE ROSAS PABLO FERNANDO",
+          "14:30 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "CÁTEDRA 03",
+          "DE ROSAS PABLO FERNANDO",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ICG4114_VC03",
+      "vacantes_paquete": "50",
+      "profesor": "DE ROSAS PABLO FERNANDO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "ICG4115": [
+    {
+      "id_ramo": "ICG4115",
+      "nombre": "TALLER DE COMUNICACIÓN 1",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "B",
+          "CÁTEDRA 01",
+          "VARGAS MARIA PAZ",
+          "10:00 - 11:20"
+        ],
+        [
+          "JU",
+          "B",
+          "CÁTEDRA 01",
+          "VARGAS MARIA PAZ",
+          "10:00 - 11:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "ICG4115_FG01",
+      "vacantes_paquete": "4",
+      "profesor": "VARGAS MARIA PAZ",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4115",
+      "nombre": "TALLER DE COMUNICACIÓN 1",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "B",
+          "CÁTEDRA 01",
+          "VARGAS MARIA PAZ",
+          "10:00 - 11:20"
+        ],
+        [
+          "JU",
+          "B",
+          "CÁTEDRA 01",
+          "VARGAS MARIA PAZ",
+          "10:00 - 11:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ICG4115_VC01",
+      "vacantes_paquete": "46",
+      "profesor": "VARGAS MARIA PAZ",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4115",
+      "nombre": "TALLER DE COMUNICACIÓN 1",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MI",
+          "E",
+          "CÁTEDRA 02",
+          "VARGAS MARIA PAZ",
+          "14:30 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "CÁTEDRA 02",
+          "VARGAS MARIA PAZ",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "ICG4115_FG02",
+      "vacantes_paquete": "4",
+      "profesor": "VARGAS MARIA PAZ",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4115",
+      "nombre": "TALLER DE COMUNICACIÓN 1",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MI",
+          "E",
+          "CÁTEDRA 02",
+          "VARGAS MARIA PAZ",
+          "14:30 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "CÁTEDRA 02",
+          "VARGAS MARIA PAZ",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ICG4115_VC02",
+      "vacantes_paquete": "55",
+      "profesor": "VARGAS MARIA PAZ",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4115",
+      "nombre": "TALLER DE COMUNICACIÓN 1",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 3",
+      "horarios": [
+        [
+          "LU",
+          "C",
+          "CÁTEDRA 03",
+          "VARGAS MARIA PAZ",
+          "11:30 - 12:50"
+        ],
+        [
+          "JU",
+          "C",
+          "CÁTEDRA 03",
+          "VARGAS MARIA PAZ",
+          "11:30 - 12:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "ICG4115_FG03",
+      "vacantes_paquete": "4",
+      "profesor": "VARGAS MARIA PAZ",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "ICG4115",
+      "nombre": "TALLER DE COMUNICACIÓN 1",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 3",
+      "horarios": [
+        [
+          "LU",
+          "C",
+          "CÁTEDRA 03",
+          "VARGAS MARIA PAZ",
+          "11:30 - 12:50"
+        ],
+        [
+          "JU",
+          "C",
+          "CÁTEDRA 03",
+          "VARGAS MARIA PAZ",
+          "11:30 - 12:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "ICG4115_VC03",
+      "vacantes_paquete": "46",
+      "profesor": "VARGAS MARIA PAZ",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CAV02111": [
+    {
+      "id_ramo": "CAV02111",
+      "nombre": "FUNDAMENTOS DE CONTABILIDAD",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "I",
+          "CÁTEDRA 01",
+          "GANGAS JUAN BAUTISTA",
+          "20:15 - 21:35"
+        ],
+        [
+          "JU",
+          "I",
+          "CÁTEDRA 01",
+          "GANGAS JUAN BAUTISTA",
+          "20:15 - 21:35"
+        ],
+        [
+          "SA",
+          "B",
+          "AYUDANTÍA OBLIGATORIA 01",
+          "ASTORGA FELIPE",
+          "10:00 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "CAV02111_VC1",
+      "vacantes_paquete": "35",
+      "profesor": "GANGAS JUAN BAUTISTA",
+      "profesor_lab": "",
+      "ayudante": "ASTORGA FELIPE"
+    },
+    {
+      "id_ramo": "CAV02111",
+      "nombre": "FUNDAMENTOS DE CONTABILIDAD",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "SA",
+          "B",
+          "AYUDANTÍA OBLIGATORIA 01",
+          "ASTORGA FELIPE",
+          "10:00 - 11:20"
+        ],
+        [
+          "MA",
+          "I",
+          "CÁTEDRA 01",
+          "GANGAS JUAN BAUTISTA",
+          "20:15 - 21:35"
+        ],
+        [
+          "JU",
+          "I",
+          "CÁTEDRA 01",
+          "GANGAS JUAN BAUTISTA",
+          "20:15 - 21:35"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CAV02111_FG",
+      "vacantes_paquete": "6",
+      "profesor": "GANGAS JUAN BAUTISTA",
+      "profesor_lab": "",
+      "ayudante": "ASTORGA FELIPE"
+    },
+    {
+      "id_ramo": "CAV02111",
+      "nombre": "FUNDAMENTOS DE CONTABILIDAD",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MA",
+          "I",
+          "CÁTEDRA 02",
+          "",
+          "20:15 - 21:35"
+        ],
+        [
+          "JU",
+          "I",
+          "CÁTEDRA 02",
+          "",
+          "20:15 - 21:35"
+        ],
+        [
+          "SA",
+          "B",
+          "AYUDANTÍA OBLIGATORIA 02",
+          "",
+          "10:00 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "CAV02111_VC2",
+      "vacantes_paquete": "35",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CAV02112": [
+    {
+      "id_ramo": "CAV02112",
+      "nombre": "ADMINISTRACIÓN",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "H",
+          "CÁTEDRA 01",
+          "SILVA JUAN PABLO",
+          "18:50 - 20:10"
+        ],
+        [
+          "JU",
+          "H",
+          "CÁTEDRA 01",
+          "SILVA JUAN PABLO",
+          "18:50 - 20:10"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "CAV02112_VC1",
+      "vacantes_paquete": "35",
+      "profesor": "SILVA JUAN PABLO",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "CAV02112",
+      "nombre": "ADMINISTRACIÓN",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "H",
+          "CÁTEDRA 01",
+          "SILVA JUAN PABLO",
+          "18:50 - 20:10"
+        ],
+        [
+          "JU",
+          "H",
+          "CÁTEDRA 01",
+          "SILVA JUAN PABLO",
+          "18:50 - 20:10"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CAV02112_FG",
+      "vacantes_paquete": "6",
+      "profesor": "SILVA JUAN PABLO",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "CAV02112",
+      "nombre": "ADMINISTRACIÓN",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MA",
+          "H",
+          "CÁTEDRA 02",
+          "",
+          "18:50 - 20:10"
+        ],
+        [
+          "JU",
+          "H",
+          "CÁTEDRA 02",
+          "",
+          "18:50 - 20:10"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "CAV02112_VC2",
+      "vacantes_paquete": "35",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CAV02113": [
+    {
+      "id_ramo": "CAV02113",
+      "nombre": "DERECHO LABORAL Y SOCIEDADES",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "I",
+          "CÁTEDRA 01",
+          "ROBLES GUSTAVO ENRIQUE",
+          "20:15 - 21:35"
+        ],
+        [
+          "MI",
+          "I",
+          "CÁTEDRA 01",
+          "ROBLES GUSTAVO ENRIQUE",
+          "20:15 - 21:35"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "CAV02113_VC1",
+      "vacantes_paquete": "35",
+      "profesor": "ROBLES GUSTAVO ENRIQUE",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "CAV02113",
+      "nombre": "DERECHO LABORAL Y SOCIEDADES",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "I",
+          "CÁTEDRA 01",
+          "ROBLES GUSTAVO ENRIQUE",
+          "20:15 - 21:35"
+        ],
+        [
+          "MI",
+          "I",
+          "CÁTEDRA 01",
+          "ROBLES GUSTAVO ENRIQUE",
+          "20:15 - 21:35"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CAV02113_FG",
+      "vacantes_paquete": "6",
+      "profesor": "ROBLES GUSTAVO ENRIQUE",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "CAV02113",
+      "nombre": "DERECHO LABORAL Y SOCIEDADES",
+      "creditos_asignatura": "4",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "LU",
+          "I",
+          "CÁTEDRA 02",
+          "",
+          "20:15 - 21:35"
+        ],
+        [
+          "MI",
+          "I",
+          "CÁTEDRA 02",
+          "",
+          "20:15 - 21:35"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "CAV02113_VC2",
+      "vacantes_paquete": "35",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5034": [
+    {
+      "id_ramo": "CFG5034",
+      "nombre": "ASTRONOMÍA Y LITERATURA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "F",
+          "CÁTEDRA FG01",
+          "LABBE ERIKA FABIOLA, DEL RÍO ALEJANDRA JULIA",
+          "16:00 - 17:20"
+        ],
+        [
+          "MI",
+          "F",
+          "CÁTEDRA FG01",
+          "LABBE ERIKA FABIOLA, DEL RÍO ALEJANDRA JULIA",
+          "16:00 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5034_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "LABBE ERIKA FABIOLA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5037": [
+    {
+      "id_ramo": "CFG5037",
+      "nombre": "CONTROVERSIAS MORALES DE AYER Y HOY",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "B",
+          "CÁTEDRA DE FG",
+          "MENA MILLARAY ANTONIA, BOITANO ANGELA ROSSANA",
+          "10:00 - 12:50"
+        ],
+        [
+          "JU",
+          "C",
+          "CÁTEDRA DE FG",
+          "MENA MILLARAY ANTONIA, BOITANO ANGELA ROSSANA",
+          "10:00 - 12:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5037_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "MENA MILLARAY ANTONIA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "EDP05111": [
+    {
+      "id_ramo": "EDP05111",
+      "nombre": "PSICOLOGÍA DEL DESARROLLO Y NEUROCIENCIA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "A",
+          "CÁTEDRA 01",
+          "DEL RIO MARIA FRANCISCA",
+          "08:30 - 11:20"
+        ],
+        [
+          "MI",
+          "B",
+          "CÁTEDRA 01",
+          "DEL RIO MARIA FRANCISCA",
+          "08:30 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "EDP05111_VC1",
+      "vacantes_paquete": "30",
+      "profesor": "DEL RIO MARIA FRANCISCA",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDP05111",
+      "nombre": "PSICOLOGÍA DEL DESARROLLO Y NEUROCIENCIA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "A",
+          "CÁTEDRA 01",
+          "DEL RIO MARIA FRANCISCA",
+          "08:30 - 11:20"
+        ],
+        [
+          "MI",
+          "B",
+          "CÁTEDRA 01",
+          "DEL RIO MARIA FRANCISCA",
+          "08:30 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "EDP05111_FG1",
+      "vacantes_paquete": "5",
+      "profesor": "DEL RIO MARIA FRANCISCA",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDP05111",
+      "nombre": "PSICOLOGÍA DEL DESARROLLO Y NEUROCIENCIA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "LU",
+          "A",
+          "CÁTEDRA 02",
+          "SANTA MARIA ISIDORA",
+          "08:30 - 11:20"
+        ],
+        [
+          "LU",
+          "B",
+          "CÁTEDRA 02",
+          "SANTA MARIA ISIDORA",
+          "08:30 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "EDP05111_VC2",
+      "vacantes_paquete": "30",
+      "profesor": "SANTA MARIA ISIDORA",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDP05111",
+      "nombre": "PSICOLOGÍA DEL DESARROLLO Y NEUROCIENCIA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "LU",
+          "A",
+          "CÁTEDRA 02",
+          "SANTA MARIA ISIDORA",
+          "08:30 - 11:20"
+        ],
+        [
+          "LU",
+          "B",
+          "CÁTEDRA 02",
+          "SANTA MARIA ISIDORA",
+          "08:30 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "EDP05111_FG2",
+      "vacantes_paquete": "5",
+      "profesor": "SANTA MARIA ISIDORA",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDP05111",
+      "nombre": "PSICOLOGÍA DEL DESARROLLO Y NEUROCIENCIA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 3",
+      "horarios": [
+        [
+          "MI",
+          "E",
+          "CÁTEDRA 03",
+          "CUEVAS ALEJANDRA",
+          "14:30 - 17:20"
+        ],
+        [
+          "MI",
+          "F",
+          "CÁTEDRA 03",
+          "CUEVAS ALEJANDRA",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "EDP05111_VC3",
+      "vacantes_paquete": "30",
+      "profesor": "CUEVAS ALEJANDRA",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "EDP05111",
+      "nombre": "PSICOLOGÍA DEL DESARROLLO Y NEUROCIENCIA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 3",
+      "horarios": [
+        [
+          "MI",
+          "E",
+          "CÁTEDRA 03",
+          "CUEVAS ALEJANDRA",
+          "14:30 - 17:20"
+        ],
+        [
+          "MI",
+          "F",
+          "CÁTEDRA 03",
+          "CUEVAS ALEJANDRA",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "EDP05111_FG3",
+      "vacantes_paquete": "5",
+      "profesor": "CUEVAS ALEJANDRA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "SOC09213": [
+    {
+      "id_ramo": "SOC09213",
+      "nombre": "MÉTODOS CUALITATIVOS I",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "C",
+          "TALLER 01",
+          "MARTINEZ SOLEDAD ALEJANDRA",
+          "11:30 - 12:50"
+        ],
+        [
+          "MI",
+          "D",
+          "CÁTEDRA MADRE",
+          "MARTINEZ SOLEDAD ALEJANDRA",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "SOC09213_VC1",
+      "vacantes_paquete": "30",
+      "profesor": "MARTINEZ SOLEDAD ALEJANDRA",
+      "profesor_lab": "",
+      "ayudante": ""
+    },
+    {
+      "id_ramo": "SOC09213",
+      "nombre": "MÉTODOS CUALITATIVOS I",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 2",
+      "horarios": [
+        [
+          "MI",
+          "D",
+          "CÁTEDRA MADRE",
+          "MARTINEZ SOLEDAD ALEJANDRA",
+          "13:00 - 14:20"
+        ],
+        [
+          "VI",
+          "B",
+          "TALLER 02",
+          "MARTINEZ SOLEDAD ALEJANDRA",
+          "10:00 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes de Carrera",
+      "paquete": "SOC09213_VC2",
+      "vacantes_paquete": "30",
+      "profesor": "MARTINEZ SOLEDAD ALEJANDRA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5046": [
+    {
+      "id_ramo": "CFG5046",
+      "nombre": "BRECHAS DIGITALES, POLÍTICAS PÚBLICAS Y",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "H",
+          "CÁTEDRA FG01",
+          "PETIT DAVID LEONARDO",
+          "18:50 - 21:35"
+        ],
+        [
+          "LU",
+          "I",
+          "CÁTEDRA FG01",
+          "PETIT DAVID LEONARDO",
+          "18:50 - 21:35"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5046_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "PETIT DAVID LEONARDO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5048": [
+    {
+      "id_ramo": "CFG5048",
+      "nombre": "ALIMENTACIÓN CULTURA Y POL. PÚBLICAS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "F",
+          "CÁTEDRA FG01",
+          "ALVEAR ALEJANDRA PAZ",
+          "16:00 - 18:45"
+        ],
+        [
+          "JU",
+          "G",
+          "CÁTEDRA FG01",
+          "ALVEAR ALEJANDRA PAZ",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5048_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "ALVEAR ALEJANDRA PAZ",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5049": [
+    {
+      "id_ramo": "CFG5049",
+      "nombre": "BIODIVERSIDAD, M. AMBIENTE Y CIUDADANÍA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "H",
+          "CÁTEDRA DE FG 01",
+          "ZURITA CARLOS NICOLÁS FELIPE",
+          "18:50 - 21:35"
+        ],
+        [
+          "MA",
+          "I",
+          "CÁTEDRA DE FG 01",
+          "ZURITA CARLOS NICOLÁS FELIPE",
+          "18:50 - 21:35"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5049_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "ZURITA CARLOS NICOLÁS FELIPE",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5051": [
+    {
+      "id_ramo": "CFG5051",
+      "nombre": "MOVIMIENTOS JUVENILES EN EL SIGLO XX-XXI",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "G",
+          "CÁTEDRA FG01",
+          "SANTA CRUZ YANNY PAOLA",
+          "17:25 - 18:45"
+        ],
+        [
+          "MI",
+          "G",
+          "CÁTEDRA FG01",
+          "SANTA CRUZ YANNY PAOLA",
+          "17:25 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5051_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "SANTA CRUZ YANNY PAOLA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5052": [
+    {
+      "id_ramo": "CFG5052",
+      "nombre": "RACIALISMO: DISCURSOS Y REPRESENTACIONES",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "A",
+          "CÁTEDRA FG01",
+          "ARRE MONTSERRAT NICOLE",
+          "08:30 - 09:50"
+        ],
+        [
+          "VI",
+          "A",
+          "CÁTEDRA FG01",
+          "ARRE MONTSERRAT NICOLE",
+          "08:30 - 09:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5052_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "ARRE MONTSERRAT NICOLE",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5054": [
+    {
+      "id_ramo": "CFG5054",
+      "nombre": "PAISAJE Y PODER",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "SA",
+          "B",
+          "CÁTEDRA DE FG 01",
+          "FARRIOL ROBERTO JESÚS",
+          "10:00 - 12:50"
+        ],
+        [
+          "SA",
+          "C",
+          "CÁTEDRA DE FG 01",
+          "FARRIOL ROBERTO JESÚS",
+          "10:00 - 12:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5054_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "FARRIOL ROBERTO JESÚS",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5053": [
+    {
+      "id_ramo": "CFG5053",
+      "nombre": "DEPORTE, GLOBALIZACIÓN Y PODER",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "A",
+          "CÁTEDRA FG01",
+          "VILCHES DIEGO ANTONIO",
+          "08:30 - 09:50"
+        ],
+        [
+          "VI",
+          "A",
+          "CÁTEDRA FG01",
+          "VILCHES DIEGO ANTONIO",
+          "08:30 - 09:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5053_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "VILCHES DIEGO ANTONIO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5050": [
+    {
+      "id_ramo": "CFG5050",
+      "nombre": "HERRAMIENTAS PARA LAS IAS GENERATIVAS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "G",
+          "CÁTEDRA DE FG 01",
+          "JORDÁN ALVARO MATEO",
+          "17:25 - 18:45"
+        ],
+        [
+          "VI",
+          "G",
+          "CÁTEDRA DE FG 01",
+          "JORDÁN ALVARO MATEO",
+          "17:25 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5050_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "JORDÁN ALVARO MATEO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5055": [
+    {
+      "id_ramo": "CFG5055",
+      "nombre": "CONFLICTOS SOCIOAMBIENTALES Y CRISIS GL.",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "D",
+          "CÁTEDRA DE FG 01",
+          "RIVERA RODRIGO OSVALDO, FRANCHINI VICENTE ALFREDO",
+          "13:00 - 15:50"
+        ],
+        [
+          "JU",
+          "E",
+          "CÁTEDRA DE FG 01",
+          "RIVERA RODRIGO OSVALDO, FRANCHINI VICENTE ALFREDO",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5055_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "RIVERA RODRIGO OSVALDO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5058": [
+    {
+      "id_ramo": "CFG5058",
+      "nombre": "BORDERS AND SOCIAL MOVEMENTS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "E",
+          "CÁTEDRA FG01 (100% EN INGLÉS)",
+          "VIAL XIMENA",
+          "14:30 - 15:50"
+        ],
+        [
+          "JU",
+          "E",
+          "CÁTEDRA FG01 (100% EN INGLÉS)",
+          "VIAL XIMENA",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5058_FG01",
+      "vacantes_paquete": "45",
+      "profesor": "VIAL XIMENA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5060": [
+    {
+      "id_ramo": "CFG5060",
+      "nombre": "CHINA DIGITAL: TECNOLOGÍA Y SOCIEDAD",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "F",
+          "CÁTEDRA B-LEARNING 01",
+          "ARAYA AUGUSTO IGNACIO",
+          "16:00 - 18:45"
+        ],
+        [
+          "MA",
+          "G",
+          "CÁTEDRA B-LEARNING 01",
+          "ARAYA AUGUSTO IGNACIO",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5060_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "ARAYA AUGUSTO IGNACIO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5061": [
+    {
+      "id_ramo": "CFG5061",
+      "nombre": "LA DEMOCRATIZACIÓN DEL ESPACIO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "H",
+          "CÁTEDRA B-LEARNING 01",
+          "MARDONES MARCELO MAURICIO",
+          "18:50 - 20:10"
+        ],
+        [
+          "JU",
+          "H",
+          "CÁTEDRA B-LEARNING 01",
+          "MARDONES MARCELO MAURICIO",
+          "18:50 - 20:10"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5061_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "MARDONES MARCELO MAURICIO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5067": [
+    {
+      "id_ramo": "CFG5067",
+      "nombre": "LA ORGANIZACIÓN DEL CAOS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "D",
+          "CÁTEDRA B-LEARNING 01",
+          "CIEZA LUCAS ALEJO",
+          "13:00 - 15:50"
+        ],
+        [
+          "JU",
+          "E",
+          "CÁTEDRA B-LEARNING 01",
+          "CIEZA LUCAS ALEJO",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5067_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "CIEZA LUCAS ALEJO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5070": [
+    {
+      "id_ramo": "CFG5070",
+      "nombre": "CLIMATE FUTURES: SCIENCE, TECHNOLOGY",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "E",
+          "CÁTEDRA FG01",
+          "TALLONI NICOLÁS ERNESTO",
+          "14:30 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "CÁTEDRA FG01",
+          "TALLONI NICOLÁS ERNESTO",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5070_FG01",
+      "vacantes_paquete": "35",
+      "profesor": "TALLONI NICOLÁS ERNESTO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5071": [
+    {
+      "id_ramo": "CFG5071",
+      "nombre": "FILOSOFÍA, SUFRIMIENTO, FUERZA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "CÁTEDRA 01",
+          "BAEZA KAREN, MESSINA AICHA LIVIANA",
+          "13:00 - 14:20"
+        ],
+        [
+          "JU",
+          "D",
+          "CÁTEDRA 01",
+          "BAEZA KAREN, MESSINA AICHA LIVIANA",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5071_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "BAEZA KAREN",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5073": [
+    {
+      "id_ramo": "CFG5073",
+      "nombre": "HISTORIA Y POLÍTICAS DE LOS CUERPOS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "D",
+          "CÁTEDRA FG01",
+          "VILLASECA THOMAS MATHIAS, BARRIENTOS CLAUDIO JAVIER",
+          "13:00 - 14:20"
+        ],
+        [
+          "MI",
+          "D",
+          "CÁTEDRA FG01",
+          "VILLASECA THOMAS MATHIAS, BARRIENTOS CLAUDIO JAVIER",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5073_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "VILLASECA THOMAS MATHIAS",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5074": [
+    {
+      "id_ramo": "CFG5074",
+      "nombre": "DESINFORMACIÓN Y FAKE NEWS EN ERA DE IA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "F",
+          "CÁTEDRA FG01",
+          "GARCIA FERNANDO MARTIN",
+          "16:00 - 18:45"
+        ],
+        [
+          "LU",
+          "G",
+          "CÁTEDRA FG01",
+          "GARCIA FERNANDO MARTIN",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5074_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "GARCIA FERNANDO MARTIN",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5080": [
+    {
+      "id_ramo": "CFG5080",
+      "nombre": "A PERMANENT REVOLUTION",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "E",
+          "CÁTEDRA FG01",
+          "GONZALEZ MARIA JOSE",
+          "14:30 - 17:20"
+        ],
+        [
+          "MI",
+          "F",
+          "CÁTEDRA FG01",
+          "GONZALEZ MARIA JOSE",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5080_FG01",
+      "vacantes_paquete": "35",
+      "profesor": "GONZALEZ MARIA JOSE",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5084": [
+    {
+      "id_ramo": "CFG5084",
+      "nombre": "(RE) PRESENTACIONES DE LA MUJER",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "A",
+          "CÁTEDRA FG01",
+          "SUAZO ROBERTO FRANCISCO",
+          "08:30 - 09:50"
+        ],
+        [
+          "JU",
+          "A",
+          "CÁTEDRA FG01",
+          "SUAZO ROBERTO FRANCISCO",
+          "08:30 - 09:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5084_FG01",
+      "vacantes_paquete": "53",
+      "profesor": "SUAZO ROBERTO FRANCISCO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5091": [
+    {
+      "id_ramo": "CFG5091",
+      "nombre": "DEMOCRACIA EN TIEMPOS DE CAMBIO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "D",
+          "CÁTEDRA B-LEARNING 01",
+          "RODRIGUEZ ROSARIO CAROLINA",
+          "13:00 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "CÁTEDRA B-LEARNING 01",
+          "RODRIGUEZ ROSARIO CAROLINA",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5091_FG01",
+      "vacantes_paquete": "61",
+      "profesor": "RODRIGUEZ ROSARIO CAROLINA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5092": [
+    {
+      "id_ramo": "CFG5092",
+      "nombre": "HUMAN REALITES ON SECURATIZATION",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "CÁTEDRA FG01 100% EN INGLÉS (COIL)",
+          "JORQUERA CONSTANZA FERNANDA",
+          "13:00 - 14:20"
+        ],
+        [
+          "JU",
+          "D",
+          "CÁTEDRA FG01 100% EN INGLÉS (COIL)",
+          "JORQUERA CONSTANZA FERNANDA",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5092_FG01",
+      "vacantes_paquete": "41",
+      "profesor": "JORQUERA CONSTANZA FERNANDA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5095": [
+    {
+      "id_ramo": "CFG5095",
+      "nombre": "AI LANDSCAPES",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "F",
+          "CÁTEDRA FG01 100% EN INGLÉS",
+          "ROSSI ALEJANDRO",
+          "16:00 - 17:20"
+        ],
+        [
+          "JU",
+          "F",
+          "CÁTEDRA FG01 100% EN INGLÉS",
+          "ROSSI ALEJANDRO",
+          "16:00 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5095_FG01",
+      "vacantes_paquete": "40",
+      "profesor": "ROSSI ALEJANDRO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5100": [
+    {
+      "id_ramo": "CFG5100",
+      "nombre": "EL MAPA NO ES TERRITORIO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "C",
+          "CÁTEDRA 01",
+          "RIOS MACARENA",
+          "11:30 - 12:50"
+        ],
+        [
+          "JU",
+          "C",
+          "CÁTEDRA 01",
+          "RIOS MACARENA",
+          "11:30 - 12:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5100_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "RIOS MACARENA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5104": [
+    {
+      "id_ramo": "CFG5104",
+      "nombre": "LA CRISIS DE AUTORIDAD CONTEMPORÁNEAS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "G",
+          "CÁTEDRA FG01",
+          "ALONSO ANDRÉS",
+          "17:25 - 18:45"
+        ],
+        [
+          "JU",
+          "G",
+          "CÁTEDRA FG01",
+          "ALONSO ANDRÉS",
+          "17:25 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5104_FG01",
+      "vacantes_paquete": "60",
+      "profesor": "ALONSO ANDRÉS",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5106": [
+    {
+      "id_ramo": "CFG5106",
+      "nombre": "CUERPOS, SEXO Y METÁFORAS BIOLÓGICAS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "E",
+          "CÁTEDRA FG01",
+          "IVON FIGUEROA, DIAZ JORGE ESTEBAN",
+          "14:30 - 17:20"
+        ],
+        [
+          "LU",
+          "F",
+          "CÁTEDRA FG01",
+          "IVON FIGUEROA, DIAZ JORGE ESTEBAN",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5106_FG01",
+      "vacantes_paquete": "60",
+      "profesor": "IVON FIGUEROA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5107": [
+    {
+      "id_ramo": "CFG5107",
+      "nombre": "TRUE CRIME Y CULTURA CONTEMPÓRANEA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "D",
+          "CÁTEDRA FG01",
+          "ILABACA PAULA ANDREA",
+          "13:00 - 14:20"
+        ],
+        [
+          "MI",
+          "D",
+          "CÁTEDRA FG01",
+          "ILABACA PAULA ANDREA",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5107_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "ILABACA PAULA ANDREA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5108": [
+    {
+      "id_ramo": "CFG5108",
+      "nombre": "FRONTERAS MOVEDIZAS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "E",
+          "CÁTEDRA FG01",
+          "ESTEFANE ANDRÉS",
+          "14:30 - 17:20"
+        ],
+        [
+          "LU",
+          "F",
+          "CÁTEDRA FG01",
+          "ESTEFANE ANDRÉS",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5108_FG01",
+      "vacantes_paquete": "51",
+      "profesor": "ESTEFANE ANDRÉS",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5109": [
+    {
+      "id_ramo": "CFG5109",
+      "nombre": "UN MUNDO MATERIAL",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "D",
+          "CÁTEDRA FG01",
+          "URRUTIA CAMILA",
+          "13:00 - 14:20"
+        ],
+        [
+          "VI",
+          "D",
+          "CÁTEDRA FG01",
+          "URRUTIA CAMILA",
+          "13:00 - 14:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5109_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "URRUTIA CAMILA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5110": [
+    {
+      "id_ramo": "CFG5110",
+      "nombre": "PATRIMONIO Y FUTURO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "D",
+          "CÁTEDRA FG01",
+          "ZUROB AMANDA, PONCE DE LEÓN MACARENA",
+          "13:00 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "CÁTEDRA FG01",
+          "ZUROB AMANDA, PONCE DE LEÓN MACARENA",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5110_FG01",
+      "vacantes_paquete": "56",
+      "profesor": "ZUROB AMANDA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5111": [
+    {
+      "id_ramo": "CFG5111",
+      "nombre": "HUMANIDADES AMBIENTALES",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "SA",
+          "B",
+          "B-LEARNING FG01",
+          "PLAZA CAMILA BELÉN",
+          "10:00 - 12:50"
+        ],
+        [
+          "SA",
+          "C",
+          "B-LEARNING FG01",
+          "PLAZA CAMILA BELÉN",
+          "10:00 - 12:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5111_CB01",
+      "vacantes_paquete": "60",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5112": [
+    {
+      "id_ramo": "CFG5112",
+      "nombre": "HUMANIDADES DIGITALES E IA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "F",
+          "B-LEARNING 01",
+          "SUAZO ANTONIO, CALDERON GUILLERMO DANIEL",
+          "16:00 - 18:45"
+        ],
+        [
+          "MI",
+          "G",
+          "B-LEARNING 01",
+          "SUAZO ANTONIO, CALDERON GUILLERMO DANIEL",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5112_CB01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5114": [
+    {
+      "id_ramo": "CFG5114",
+      "nombre": "LA ARQUITECTURA DEL ARCHIVO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "E",
+          "CÁTEDRA FG01",
+          "RICHARDS ARIEL FLORENCIA",
+          "14:30 - 17:20"
+        ],
+        [
+          "MI",
+          "F",
+          "CÁTEDRA FG01",
+          "RICHARDS ARIEL FLORENCIA",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5114_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "RICHARDS ARIEL FLORENCIA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5117": [
+    {
+      "id_ramo": "CFG5117",
+      "nombre": "INTRODUCCIÓN A LA CIENCIA DE LA IA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "F",
+          "B-LEARNING 01",
+          "ATKINSON JOHN ANTHONY",
+          "16:00 - 18:45"
+        ],
+        [
+          "MI",
+          "G",
+          "B-LEARNING 01",
+          "ATKINSON JOHN ANTHONY",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5117_CB01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5119": [
+    {
+      "id_ramo": "CFG5119",
+      "nombre": "CHILE EN CLAVE LATINOAMERICANA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "F",
+          "CÁTEDRA FG01 COIL",
+          "LEIVA FRANCISCA ANDREA",
+          "16:00 - 17:20"
+        ],
+        [
+          "MI",
+          "F",
+          "CÁTEDRA FG01 COIL",
+          "LEIVA FRANCISCA ANDREA",
+          "16:00 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5119_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "LEIVA FRANCISCA ANDREA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5120": [
+    {
+      "id_ramo": "CFG5120",
+      "nombre": "GOBERNANZA POP: TECNOPOPULISMO Y BIOP.",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "SA",
+          "B",
+          "CÁTEDRA FG01",
+          "SEGOVIA JORGE DAVID",
+          "10:00 - 12:50"
+        ],
+        [
+          "SA",
+          "C",
+          "CÁTEDRA FG01",
+          "SEGOVIA JORGE DAVID",
+          "10:00 - 12:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5120_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "SEGOVIA JORGE DAVID",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5122": [
+    {
+      "id_ramo": "CFG5122",
+      "nombre": "DERECHO Y CIUDADANÍAS DIGITALES",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "F",
+          "CÁTEDRA FG01",
+          "ORTIZ LEONARDO",
+          "16:00 - 18:45"
+        ],
+        [
+          "MA",
+          "G",
+          "CÁTEDRA FG01",
+          "ORTIZ LEONARDO",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5122_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "ORTIZ LEONARDO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5123": [
+    {
+      "id_ramo": "CFG5123",
+      "nombre": "SOCIEDAD CIVIL Y GOBERNANZA DE LAS PP",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "F",
+          "CÁTEDRA FG01",
+          "SAGREDO MARIA PAZ",
+          "16:00 - 18:45"
+        ],
+        [
+          "JU",
+          "G",
+          "CÁTEDRA FG01",
+          "SAGREDO MARIA PAZ",
+          "16:00 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5123_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "SAGREDO MARIA PAZ",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5124": [
+    {
+      "id_ramo": "CFG5124",
+      "nombre": "LA LECTURA COMO ENCUENTRO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "E",
+          "CÁTEDRA FG01",
+          "VESELY CAROLA",
+          "14:30 - 17:20"
+        ],
+        [
+          "JU",
+          "F",
+          "CÁTEDRA FG01",
+          "VESELY CAROLA",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5124_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "VESELY CAROLA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5125": [
+    {
+      "id_ramo": "CFG5125",
+      "nombre": "MUJERES Y LOCURA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "G",
+          "CÁTEDRA  FG01",
+          "CLOSS MARINA YASMINE",
+          "17:25 - 18:45"
+        ],
+        [
+          "JU",
+          "G",
+          "CÁTEDRA  FG01",
+          "CLOSS MARINA YASMINE",
+          "17:25 - 18:45"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5125_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "CLOSS MARINA YASMINE",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5126": [
+    {
+      "id_ramo": "CFG5126",
+      "nombre": "FILOSOFÍA POLÍTICA LATINOAMERICANA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "F",
+          "CÁTEDRA  FG01",
+          "SOFFIA PABLO ERNESTO",
+          "16:00 - 17:20"
+        ],
+        [
+          "MI",
+          "F",
+          "CÁTEDRA  FG01",
+          "SOFFIA PABLO ERNESTO",
+          "16:00 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5126_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "SOFFIA PABLO ERNESTO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5127": [
+    {
+      "id_ramo": "CFG5127",
+      "nombre": "CULTURA IMPRESA, GÉNERO Y GUERRA FRÍA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "A",
+          "CÁTEDRA FG01",
+          "CABRERA ELISA",
+          "08:30 - 11:20"
+        ],
+        [
+          "MA",
+          "B",
+          "CÁTEDRA FG01",
+          "CABRERA ELISA",
+          "08:30 - 11:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5127_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "CABRERA ELISA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5128": [
+    {
+      "id_ramo": "CFG5128",
+      "nombre": "PROTECCIÓN DATOS PERSONALES EN LA ERA IA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "G",
+          "CÁTEDRA FG01",
+          "GARCIA FERNANDO MARTIN",
+          "17:25 - 18:45"
+        ],
+        [
+          "VI",
+          "F",
+          "CÁTEDRA FG01",
+          "GARCIA FERNANDO MARTIN",
+          "16:00 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5128_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "GARCIA FERNANDO MARTIN",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5129": [
+    {
+      "id_ramo": "CFG5129",
+      "nombre": "DESAFIOS DEL CAMBIO CLIMÁTICO",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "E",
+          "CÁTEDRA FG01",
+          "DEL RÍO JULIO JOSE",
+          "14:30 - 17:20"
+        ],
+        [
+          "LU",
+          "F",
+          "CÁTEDRA FG01",
+          "DEL RÍO JULIO JOSE",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5129_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "DEL RÍO JULIO JOSE",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5130": [
+    {
+      "id_ramo": "CFG5130",
+      "nombre": "EL LENGUAJE DE LAS MÁQUINAS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "H",
+          "CÁTEDRA FG01",
+          "MARTINEZ RICARDO MAURICIO",
+          "18:50 - 20:10"
+        ],
+        [
+          "JU",
+          "H",
+          "CÁTEDRA FG01",
+          "MARTINEZ RICARDO MAURICIO",
+          "18:50 - 20:10"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5130_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "MARTINEZ RICARDO MAURICIO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5131": [
+    {
+      "id_ramo": "CFG5131",
+      "nombre": "FILOSOFAR A TRAVÉS DEL CINE Y LA LITERAT",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "D",
+          "CÁTEDRA FG01",
+          "BOITANO ANGELA ROSSANA",
+          "13:00 - 15:50"
+        ],
+        [
+          "MA",
+          "E",
+          "CÁTEDRA FG01",
+          "BOITANO ANGELA ROSSANA",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5131_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "BOITANO ANGELA ROSSANA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5133": [
+    {
+      "id_ramo": "CFG5133",
+      "nombre": "PRENSA, ARCHIVO Y PODER",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "E",
+          "CÁTEDRA FG01",
+          "",
+          "14:30 - 17:20"
+        ],
+        [
+          "VI",
+          "F",
+          "CÁTEDRA FG01",
+          "",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5133_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5134": [
+    {
+      "id_ramo": "CFG5134",
+      "nombre": "FOOD STUDIES IN L.A LITERATURE",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MA",
+          "E",
+          "CURSO 100% EN INGLÉS",
+          "ALBERDI BEGOÑA",
+          "14:30 - 15:50"
+        ],
+        [
+          "JU",
+          "E",
+          "CURSO 100% EN INGLÉS",
+          "ALBERDI BEGOÑA",
+          "14:30 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5134_FG01",
+      "vacantes_paquete": "35",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5135": [
+    {
+      "id_ramo": "CFG5135",
+      "nombre": "SCULPTURE IN CHILE: PAST, PRESENT AND F.",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "JU",
+          "E",
+          "CLASES 100% EN INGLÉS",
+          "MUÑOZ JOSEFINA",
+          "14:30 - 17:20"
+        ],
+        [
+          "JU",
+          "F",
+          "CLASES 100% EN INGLÉS",
+          "MUÑOZ JOSEFINA",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5135_FG01",
+      "vacantes_paquete": "35",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5136": [
+    {
+      "id_ramo": "CFG5136",
+      "nombre": "AESTHETICS OF FILM MUSIC",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "VI",
+          "D",
+          "CURSO 100% EN INGLÉS",
+          "MONTALVA TRINIDAD MARIA",
+          "13:00 - 15:50"
+        ],
+        [
+          "VI",
+          "E",
+          "CURSO 100% EN INGLÉS",
+          "MONTALVA TRINIDAD MARIA",
+          "13:00 - 15:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5136_FG01",
+      "vacantes_paquete": "35",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5137": [
+    {
+      "id_ramo": "CFG5137",
+      "nombre": "MUSEOS, ARTE Y PODER",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "E",
+          "CÁTEDRA",
+          "",
+          "14:30 - 17:20"
+        ],
+        [
+          "MI",
+          "F",
+          "CÁTEDRA",
+          "",
+          "14:30 - 17:20"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5137_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5138": [
+    {
+      "id_ramo": "CFG5138",
+      "nombre": "EL CRIMINAL SÍ TIENE QUIEN LE ESCRIBA",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "LU",
+          "C",
+          "CÁTEDRA FG01",
+          "ILABACA PAULA ANDREA",
+          "11:30 - 12:50"
+        ],
+        [
+          "MI",
+          "C",
+          "CÁTEDRA FG01",
+          "ILABACA PAULA ANDREA",
+          "11:30 - 12:50"
+        ]
+      ],
+      "sede": "S-HUECHURABA",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5138_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "ILABACA PAULA ANDREA",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ],
+  "CFG5141": [
+    {
+      "id_ramo": "CFG5141",
+      "nombre": "LAB DE FUTUROS: CIENCIA Y TECNOLOGIAS",
+      "creditos_asignatura": "5",
+      "asignatura_referenciada": "",
+      "seccion": "Sección 1",
+      "horarios": [
+        [
+          "MI",
+          "B",
+          "CÁTEDRA FG01",
+          "TALLONI NICOLÁS ERNESTO",
+          "10:00 - 12:50"
+        ],
+        [
+          "MI",
+          "C",
+          "CÁTEDRA FG01",
+          "TALLONI NICOLÁS ERNESTO",
+          "10:00 - 12:50"
+        ]
+      ],
+      "sede": "S-SANTIAGO",
+      "categoria_paquete": "Vacantes FG",
+      "paquete": "CFG5141_FG01",
+      "vacantes_paquete": "55",
+      "profesor": "TALLONI NICOLÁS ERNESTO",
+      "profesor_lab": "",
+      "ayudante": ""
+    }
+  ]
+}
